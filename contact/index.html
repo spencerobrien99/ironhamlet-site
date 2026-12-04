@@ -3,87 +3,94 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Request a Demo | IronHamlet</title>
-  <meta name="description" content="Request a guided demonstration of IronHamlet, or ask about the one-day industrial cybersecurity pilot program.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io mailto:; base-uri 'self'; object-src 'none'; media-src 'self'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Request an IronHamlet demo | IronHamlet</title>
+  <meta name="description" content="Request a demonstration of the IronHamlet OT cyber range, or ask about enterprise and consultancy licensing or individual access. We reply by email.">
   <link rel="canonical" href="https://ironhamlet.com/contact/">
-  <meta name="theme-color" content="#0c141d">
+  <meta name="theme-color" content="#07090d">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="IronHamlet">
-  <meta property="og:title" content="Request a Demo | IronHamlet">
-  <meta property="og:description" content="Request a guided demonstration of IronHamlet, or ask about the one-day industrial cybersecurity pilot program.">
+  <meta property="og:title" content="Request an IronHamlet demo | IronHamlet">
+  <meta property="og:description" content="Request a demonstration of the IronHamlet OT cyber range, or ask about enterprise and consultancy licensing or individual access. We reply by email.">
   <meta property="og:url" content="https://ironhamlet.com/contact/">
   <meta property="og:image" content="https://ironhamlet.com/assets/img/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="IronHamlet: industrial cybersecurity exercises on a live plant">
+  <meta property="og:image:alt" content="IronHamlet: industrial cybersecurity simulation">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Request a Demo | IronHamlet">
-  <meta name="twitter:description" content="Request a guided demonstration of IronHamlet, or ask about the one-day industrial cybersecurity pilot program.">
-  <meta name="twitter:image" content="https://ironhamlet.com/assets/img/og-image.png">
-  <link rel="icon" href="../assets/img/mark.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/css/site.css">
+  <link rel="icon" href="/assets/img/mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script src="/assets/js/site.js" defer></script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ironhamlet.com/"}, {"@type": "ListItem", "position": 2, "name": "Request an IronHamlet demo", "item": "https://ironhamlet.com/contact/"}]}]}
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-
   <header class="site-header">
     <div class="container">
-      <a class="brand" href="../" aria-label="IronHamlet home">
-        <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="10" fill="#16222e"/><path d="M14 14h11v14h14V14h11v36H39V36H25v14H14z" fill="#2b7bcc"/><path d="M25 28h14v8H25z" fill="#5ea6ee"/></svg>
-        <span class="brand-name">IRONHAMLET</span>
-      </a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <a class="brand" href="/" aria-label="IronHamlet home"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ihg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffbd4a"/><stop offset="1" stop-color="#ff7a3d"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="#151c27"/><path d="M15 15h10v14h14V15h10v34H39V36H25v13H15z" fill="url(#ihg)"/><path d="M25 29h14v7H25z" fill="#1a1206" opacity=".55"/></svg><span class="brand-name">IRONHAMLET</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span>Menu</button>
       <nav id="site-nav" class="nav" aria-label="Primary">
-        <a href="../platform/">Platform</a>
-        <a href="../#how-it-works">How It Works</a>
-        <a href="../pilot/">Pilot Program</a>
-        <a class="btn btn-primary" href="../contact/">Request a Quote</a>
+        <a href="/platform/">Platform</a>
+        <div class="nav-group">
+          <button class="nav-sub-toggle" type="button" aria-expanded="false" aria-controls="nav-solutions">Solutions <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul id="nav-solutions" class="nav-sub"><li><a href="/solutions/industrial-organisations/">Industrial organisations<small>SOC, control room and plant teams</small></a></li><li><a href="/solutions/cybersecurity-consultancies/">Cybersecurity consultancies<small>Client exercises and assessments</small></a></li><li><a href="/solutions/research-institutions/">Research institutions<small>Controlled, auditable experiments</small></a></li><li><a href="/solutions/training-providers/">Training providers<small>Instructor-supervised courses</small></a></li><li class="nav-sub-all"><a href="/solutions/">All solutions</a></li></ul>
+        </div>
+        <a href="/environments/">Environments</a>
+        <a href="/partners/">Partners</a>
+        <a href="/knowledge/">Resources</a>
+        <a class="nav-signin" href="/login/">Sign in</a>
+        <a class="btn btn-primary btn-sm" href="/contact/?interest=demo#lead-form">Request a demo</a>
       </nav>
     </div>
   </header>
-
   <main id="main">
     <section class="page-hero">
       <div class="container">
-        <p class="eyebrow">Request a pilot or a quote</p>
-        <h1>See the plant, a live scenario, and the report.</h1>
-        <p class="lead">Tell us about your team and what you would like to see. A demonstration covers the running process, an attack against it, the evidence it leaves behind, and the after-action report.</p>
+        <p class="eyebrow">Contact</p>
+        <h1>Talk to us.</h1>
+        <p class="lead">Request a demonstration, discuss a pilot, ask about partnering, or join the early-access list. We reply by email.</p>
       </div>
     </section>
 
-    <section>
-      <div class="container split" style="align-items:start">
-        <form id="demo-form" class="form" data-endpoint="" data-mailto="spencer@ironhamlet.com" novalidate>
+    <section class="tight">
+      <div class="container split top form-first">
+        <form id="lead-form" class="form" action="mailto:spencer@ironhamlet.com" method="post" enctype="text/plain" data-endpoint="https://formspree.io/f/mrpqaqvn" data-mailto="spencer@ironhamlet.com" novalidate aria-describedby="form-required-note">
+          <p id="form-required-note" class="fineprint full u-m0">Fields marked <span aria-hidden="true">*</span><span class="sr-only">with an asterisk</span> are required.</p>
           <div class="field">
-            <label for="f-name">Name</label>
-            <input id="f-name" name="name" type="text" autocomplete="name" required maxlength="120">
+            <label for="f-name">Full name <span class="req" aria-hidden="true">*</span></label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="120" aria-describedby="f-name-err">
+            <p id="f-name-err" class="field-err" hidden></p>
           </div>
           <div class="field">
-            <label for="f-email">Work email</label>
-            <input id="f-email" name="email" type="email" autocomplete="email" required maxlength="160">
+            <label for="f-email">Business email <span class="req" aria-hidden="true">*</span></label>
+            <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="160" aria-describedby="f-email-err">
+            <p id="f-email-err" class="field-err" hidden></p>
           </div>
           <div class="field">
-            <label for="f-org">Organization</label>
-            <input id="f-org" name="organization" type="text" autocomplete="organization" required maxlength="160">
+            <label for="f-org">Company / organization <span class="opt">(optional)</span></label>
+            <input id="f-org" name="organization" type="text" autocomplete="organization" maxlength="160">
           </div>
           <div class="field">
-            <label for="f-role">Role <span class="opt">(optional)</span></label>
-            <input id="f-role" name="role" type="text" autocomplete="organization-title" maxlength="120">
-          </div>
-          <div class="field">
-            <label for="f-interest">I am interested in</label>
-            <select id="f-interest" name="interest" required>
-              <option value="Pilot">The one-day guided pilot ($2,500)</option>
-              <option value="Three-Day">The three-day cyber exercise ($6,995)</option>
-              <option value="Five-Day">The five-day full exercise (from $9,995)</option>
-              <option value="Quote">A quote for my team</option>
-              <option value="Demonstration">A guided demonstration</option>
-              <option value="Other">Something else</option>
+            <label for="f-interest">I am interested in <span class="req" aria-hidden="true">*</span></label>
+            <select id="f-interest" name="interest" required aria-describedby="f-interest-err">
+              <option value="">Select one</option>
+              <option value="Demonstration">Request a demonstration</option>
+              <option value="Pilot">Discuss a guided pilot</option>
+              <option value="Partnership">Partner with IronHamlet</option>
+              <option value="Early access">Join the early-access list</option>
+              <option value="Enterprise licensing">Enterprise or team licensing</option>
+              <option value="Consultancy licensing">Consultancy licensing</option>
+              <option value="Training provider">Training-provider licensing</option>
+              <option value="Research collaboration">Research collaboration</option>
+              <option value="Individual access">Individual access</option>
+              <option value="Support">Support</option>
+              <option value="General inquiry">General inquiry</option>
             </select>
+            <p id="f-interest-err" class="field-err" hidden></p>
           </div>
           <div class="field">
             <label for="f-size">Team size <span class="opt">(optional)</span></label>
@@ -94,32 +101,48 @@
               <option>16 or more</option>
             </select>
           </div>
+          <div class="field">
+            <label for="f-contact">Preferred contact method <span class="opt">(optional)</span></label>
+            <select id="f-contact" name="contact_method">
+              <option value="">No preference</option>
+              <option value="Email">Email</option>
+              <option value="Video call">Video call (we will email to schedule)</option>
+              <option value="Phone">Phone (add your number to the message)</option>
+            </select>
+          </div>
           <div class="field full">
-            <label for="f-msg">What would you like to see? <span class="opt">(optional)</span></label>
-            <textarea id="f-msg" name="message" maxlength="3000"></textarea>
+            <label for="f-msg">Message <span class="opt">(optional)</span></label>
+            <textarea id="f-msg" name="message" maxlength="3000" aria-describedby="f-msg-hint"></textarea>
+            <p id="f-msg-hint" class="fineprint u-mt-6">Your goals, team size, the industries you work in, or your question. Please do not include passwords or sensitive system details.</p>
           </div>
           <div class="hp" aria-hidden="true">
-            <label for="f-gotcha">Leave this field empty</label>
-            <input id="f-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+            <label for="f-website">Website</label>
+            <input id="f-website" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
           </div>
-          <input type="hidden" name="_subject" value="IronHamlet demo request">
+          <div class="field full consent">
+            <input id="f-consent" name="consent" type="checkbox" value="yes" required aria-describedby="f-consent-err">
+            <label for="f-consent">I agree that IronHamlet may use these details to respond to my request, as described in the <a href="/privacy/">privacy notice</a>. <span class="req" aria-hidden="true">*</span></label>
+            <p id="f-consent-err" class="field-err" hidden></p>
+          </div>
           <div class="full">
             <button class="btn btn-primary" type="submit">Send request</button>
-            <p class="fineprint" style="margin:10px 0 0">This opens your email application with your request filled in. You can also write to <a href="mailto:spencer@ironhamlet.com">spencer@ironhamlet.com</a>.</p>
+            <p class="fineprint u-mt-10">Prefer email? Write to <a href="mailto:spencer@ironhamlet.com?subject=IronHamlet%20inquiry">spencer@ironhamlet.com</a>.</p>
           </div>
-          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
-          <p class="fineprint full">We use the details you submit only to respond to your request. See our <a href="../privacy/">privacy notice</a>.</p>
+          <div id="form-status" class="form-status full" role="status" aria-live="polite" tabindex="-1"></div>
         </form>
 
         <div>
-          <div class="card">
-            <h3>What happens next</h3>
-            <ul class="checks" style="margin-top:12px">
-              <li>We reply by email to arrange a time for a video demonstration.</li>
-              <li>If a pilot is a fit, we confirm scope, format, and terms in writing.</li>
+          <div class="card reveal">
+            <h2 class="u-fs-15">What happens next</h2>
+            <ul class="checks u-mt-14">
+              <li>We reply by email.</li>
+              <li>For a demonstration, we arrange a video call and walk you through a recorded run of a real exercise.</li>
+              <li>Guided pilots are scoped and arranged individually.</li>
+              <li>For licensing or partnership, we confirm scope and terms in writing.</li>
+              <li>Joining the early-access list means we email you when access opens. Nothing else.</li>
             </ul>
           </div>
-          <p class="muted" style="margin-top:20px">The pilot program is a proposed one-day exercise for up to five participants. <a href="../pilot/">Read the pilot details</a>.</p>
+          <p class="muted u-mt-20">No prices are published. Licensing and pilots are quoted individually.</p>
         </div>
       </div>
     </section>
@@ -127,31 +150,57 @@
 
   <footer class="site-footer">
     <div class="container">
-      <div>
-        <a class="brand" href="../" aria-label="IronHamlet home">
-          <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="10" fill="#16222e"/><path d="M14 14h11v14h14V14h11v36H39V36H25v14H14z" fill="#2b7bcc"/><path d="M25 28h14v8H25z" fill="#5ea6ee"/></svg>
-          <span class="brand-name">IRONHAMLET</span>
-        </a>
-        <p style="margin-top:14px">Instructor-led industrial cybersecurity exercises on a live, PLC-controlled process.</p>
+      <div class="footer-cta">
+        <p><strong>Prepare for the industrial incident you have not had yet.</strong>Request a demonstration, discuss a pilot, or join the early-access list and we will tell you when access opens.</p>
+        <div class="cta-row"><a class="btn btn-primary btn-sm" href="/contact/?interest=demo#lead-form">Request a demo</a><a class="btn btn-ghost btn-sm" href="/contact/?interest=early-access#lead-form">Join the early-access list</a></div>
       </div>
-      <div>
-        <h4>Product</h4>
-        <ul>
-          <li><a href="../platform/">Platform</a></li>
-          <li><a href="../#how-it-works">How It Works</a></li>
-          <li><a href="../pilot/">Pilot Program</a></li>
-        </ul>
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="/" aria-label="IronHamlet home"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ihg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffbd4a"/><stop offset="1" stop-color="#ff7a3d"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="#151c27"/><path d="M15 15h10v14h14V15h10v34H39V36H25v13H15z" fill="url(#ihg)"/><path d="M25 29h14v7H25z" fill="#1a1206" opacity=".55"/></svg><span class="brand-name">IRONHAMLET</span></a>
+          <p class="about">Industrial cyber simulation, experimentation and readiness, on fully simulated plants. No real plant is ever connected.</p>
+        </div>
+        <div>
+          <h2>Platform</h2>
+          <ul>
+            <li><a href="/platform/">Capabilities</a></li>
+            <li><a href="/environments/">Environments</a></li>
+            <li><a href="/technology/">Technology</a></li>
+            <li><a href="/knowledge/">Knowledge centre</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Solutions</h2>
+          <ul>
+            <li><a href="/solutions/industrial-organisations/">Industrial organisations</a></li>
+            <li><a href="/solutions/cybersecurity-consultancies/">Consultancies</a></li>
+            <li><a href="/solutions/research-institutions/">Research institutions</a></li>
+            <li><a href="/solutions/training-providers/">Training providers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Company</h2>
+          <ul>
+            <li><a href="/partners/">Partner programme</a></li>
+            <li><a href="/enterprise/">Licensing</a></li>
+            <li><a href="/individual/">Individual access</a></li>
+            <li><a href="/contact/">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Support and legal</h2>
+          <ul>
+            <li><a href="/support/">LIFELINE support</a></li>
+            <li><a href="/login/">Sign in</a></li>
+            <li><a href="/privacy/">Privacy</a></li>
+            <li><a href="/terms/">Terms</a></li>
+          </ul>
+        </div>
       </div>
-      <div>
-        <h4>Contact</h4>
-        <ul>
-          <li><a href="../contact/">Request a Quote</a></li>
-          <li><a href="../privacy/">Privacy</a></li>
-        </ul>
+      <div class="legal">
+        <span>&copy; <span id="year">2026</span> IronHamlet. All facilities, companies and people in IronHamlet exercises are fictional.</span>
+        <span>Simulated environments only. Not connected to any real plant.</span>
       </div>
-      <p class="legal">&copy; <span id="year">2026</span> IronHamlet. OpenPLC, FUXA, OpenSearch, and MITRE ATT&amp;CK are the property of their respective owners and are referenced descriptively.</p>
     </div>
   </footer>
-  <script src="../assets/js/site.js" defer></script>
 </body>
 </html>

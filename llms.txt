@@ -1,0 +1,49 @@
+# IronHamlet
+
+> IronHamlet is a proprietary industrial cybersecurity simulation platform. It runs complete, fully simulated
+> industrial facilities in a desktop browser (a running process, simulated personnel and an industrial network)
+> so that teams can detect, investigate and respond to cyber attacks and review every decision afterwards.
+
+Key facts:
+- Licensed to organisations: security teams, training providers and consultancies. Enterprise and consultancy
+  licences are scoped and quoted individually.
+- Individual access: one licensed individual, one exercise at a time; pricing on request.
+- Every facility, company and person in an exercise is fictional. No exercise is connected to a real plant.
+- Capabilities on the website are marked Implemented, In development or Planned; only Implemented items are released.
+- Conversion paths are inquiry-only (demonstration, pilot, partnership, early-access list). No price is published.
+- IronHamlet does not award certifications and makes no claim of conformance to any standard.
+
+## Pages
+
+- [Industrial cyber simulation and readiness platform](https://ironhamlet.com/): IronHamlet is an industrial cyber simulation, experimentation and readiness platform: living simulated plants, SOC investigation and evidence.
+- [ICS cyber range platform: capabilities](https://ironhamlet.com/platform/): What the IronHamlet ICS cyber range does today and what is planned: environments, FREESTYLE, WATCHTOWER, NETMAP, COACH and after-action evidence.
+- [OT cyber readiness solutions by audience](https://ironhamlet.com/solutions/): How industrial organisations, cybersecurity consultancies, research institutions and training providers use IronHamlet for industrial cyber readiness.
+- [OT cyber readiness for industrial operators](https://ironhamlet.com/solutions/industrial-organisations/): Exercise your SOC, control room and plant management together on a simulated plant that matches your sector, then review the evidence of every decision.
+- [OT cyber range for security consultancies](https://ironhamlet.com/solutions/cybersecurity-consultancies/): Deliver industrial incident response exercises, assessments and workshops to your clients on private, isolated simulated plants with after-action evidence.
+- [Industrial cyber range for research institutions](https://ironhamlet.com/solutions/research-institutions/): Study industrial attacks, detections and human response on simulated plants where variation is controlled and every run leaves an auditable record.
+- [OT security training platform for providers](https://ironhamlet.com/solutions/training-providers/): Run instructor-supervised industrial cybersecurity courses on living simulated plants, with observer seats and after-action reports for every participant.
+- [Partner with IronHamlet: OT security partners](https://ironhamlet.com/partners/): Register interest in the IronHamlet partner programme for consultancies, training providers and research institutions. No partnerships are announced yet.
+- [Simulated industrial facilities for cyber training](https://ironhamlet.com/environments/): Ten simulated industrial facilities for cybersecurity training, from a refinery crude unit to water treatment, a substation and a chemical plant.
+- [Cyber-physical simulation for cybersecurity](https://ironhamlet.com/technology/): Five capabilities behind IronHamlet's cyber-physical simulation for cybersecurity: user emulation, operational entropy, modular design and auditable causality.
+- [Hands-on OT cybersecurity training online](https://ironhamlet.com/individual/): Practise detecting and responding to OT attacks on living simulated plants in your browser. Individual access for one person; pricing on request.
+- [Enterprise OT cyber range licensing](https://ironhamlet.com/enterprise/): License the IronHamlet OT cyber range for your security team, training programme or consultancy practice. A private environment, scoped and quoted individually.
+- [ICS cyber range pricing](https://ironhamlet.com/pricing/): Enterprise and consultancy licensing is quoted individually. Individual access is priced on request. Purchasing opens with the January 2027 launch.
+- [Customer sign-in](https://ironhamlet.com/login/): Sign in to the IronHamlet workspace to run industrial cybersecurity exercises. Access opens with the January 2027 launch.
+- [IronHamlet support: LIFELINE help](https://ironhamlet.com/support/): LIFELINE is IronHamlet's support: in-product help that explains the workspace and checks the platform, backed by a person when you need one.
+- [Request an IronHamlet demo](https://ironhamlet.com/contact/): Request a demonstration of the IronHamlet OT cyber range, or ask about enterprise and consultancy licensing or individual access. We reply by email.
+- [Privacy notice](https://ironhamlet.com/privacy/): How the IronHamlet website handles the information you send us: no cookies, no tracking and no third-party requests beyond the contact form.
+- [Terms of service](https://ironhamlet.com/terms/): Terms of service for IronHamlet. Terms for individual access will be published here before purchasing opens in January 2027.
+
+## Knowledge centre
+
+- [Industrial cyber range architecture explained](https://ironhamlet.com/knowledge/industrial-cyber-range-architecture/): What an industrial cyber range is made of: process simulation, control and safety logic, OT networks, telemetry, people, isolation and assessment.
+- [Cyber-physical causality: from packet to process](https://ironhamlet.com/knowledge/cyber-physical-causality/): How to trace a network action to a physical consequence, why provenance and evidence chains matter, and how auditable records improve after-action review.
+- [Operational entropy in cyber range exercises](https://ironhamlet.com/knowledge/operational-entropy/): Why scripted cyber ranges train pattern-matching, how controlled variation in plant behaviour helps, and how commit-and-reveal keeps runs verifiable.
+- [User emulation in cyber ranges for OT defence](https://ironhamlet.com/knowledge/advanced-user-emulation/): Why a simulated workforce with shifts, roles and an ordinary operational trail matters for training defenders to detect attacks in industrial environments.
+- [OT incident response training: a practical guide](https://ironhamlet.com/knowledge/ot-incident-response-training/): The OT incident response lifecycle in industry: safety first, engineering and SOC collaboration, how to exercise it and what to measure in a debrief.
+- [Industrial cybersecurity workforce development](https://ironhamlet.com/knowledge/industrial-cybersecurity-workforce-development/): Building OT security capability across IT, OT and engineering roles: role-based practice, public frameworks, and where simulation fits beside courses.
+- [Cyber range licensing for consultancies](https://ironhamlet.com/knowledge/cyber-range-licensing-for-consultancies/): How consultancies and training providers deliver industrial cyber range exercises to clients: delivery models, isolation, evidence and vendor questions.
+
+## Contact
+
+- [Contact, demonstrations, pilots and partnerships](https://ironhamlet.com/contact/)

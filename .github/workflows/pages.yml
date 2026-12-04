@@ -19,8 +19,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Pages are up to date with src/pages (no build step at deploy)
+        run: python3 tools/build_site.py --check
       - name: Check internal links and forbidden content
         run: python3 tools/check_site.py
+      - name: SEO regression gate (titles, canonicals, headings, alt text, broken links, sitemap, robots, leaks)
+        run: python3 tools/seo_check.py
+      - name: Site tool unit tests
+        run: python3 -m unittest tools.test_check_site tools.test_seo_check
   deploy:
     needs: check
     runs-on: ubuntu-latest
@@ -33,7 +39,7 @@ jobs:
       - name: Stage publishable files only
         run: |
           mkdir _site
-          cp -r index.html 404.html CNAME robots.txt sitemap.xml .nojekyll assets platform pilot contact privacy _site/
+          cp -r index.html 404.html CNAME robots.txt sitemap.xml llms.txt .nojekyll assets platform environments technology individual enterprise pricing login support contact privacy terms pilot knowledge solutions partners _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

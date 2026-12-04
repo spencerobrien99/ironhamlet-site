@@ -1,0 +1,76 @@
+<!--meta
+title: Operational entropy in cyber range exercises
+description: Why scripted cyber ranges train pattern-matching, how controlled variation in plant behaviour helps, and how commit-and-reveal keeps runs verifiable.
+primary: operational entropy
+secondary: cyber range randomisation, scenario variation, commit and reveal, exercise fairness, OT detection training
+published: 2026-11-27
+read_minutes: 6
+-->
+<p>Operational entropy is the ordinary disorder of a working plant: instruments that drift, pumps that wear, operators who start their rounds a few minutes late, a delivery that changes the production plan. Real industrial sites are never quiet and never identical from one day to the next. A training environment that leaves this out teaches something subtly wrong. This article explains why controlled variation belongs in industrial security exercises, how to introduce it without making exercises unfair, and how the variation itself can be made verifiable.</p>
+
+<h2>The problem with scripted ranges</h2>
+<p>Many exercises are built as scripts. At minute five, a phishing email arrives. At minute twelve, a workstation scans the controller network. At minute twenty, a set point changes. Scripts are easy to build, easy to brief and easy to score. They also have predictable failure modes.</p>
+<ul>
+<li><strong>Participants learn the script.</strong> After one run, or one conversation with a colleague who has done it, the exercise becomes a memory test. People look for the thing they know is coming.</li>
+<li><strong>The background is too clean.</strong> If nothing happens except the attack, any event is suspicious. Defenders never practise the real skill, which is separating an anomaly from the normal noise of operations.</li>
+<li><strong>Timing becomes a cue.</strong> When the adversary always acts at the same point, participants anticipate it. Detection speed in the exercise says little about detection speed on site.</li>
+<li><strong>Repeat runs add little.</strong> A team that runs the same script twice improves its score without improving its capability.</li>
+</ul>
+<p>The underlying issue is that scripted ranges reward pattern-matching against the scenario, rather than reasoning about the plant.</p>
+
+<h2>Two kinds of variation</h2>
+<h3>Variation in plant behaviour</h3>
+<p>Physical processes are noisy. Sensors have measurement noise and slow drift. Equipment degrades: a pump's performance falls, a heat exchanger fouls, a valve becomes sticky. Disturbances arrive from outside, such as changes in feed composition or ambient temperature. Control loops respond to all of it, so controller outputs move even when nobody touches them.</p>
+<p>When this variation is present, defenders have to learn what normal looks like as a band rather than a line. A temperature that wanders within its usual range is not an incident. A temperature that departs from it at the same moment as a network write might be.</p>
+
+<h3>Variation in operations</h3>
+<p>People and procedures vary too. Shift handovers happen at roughly, not exactly, the same time. Engineers make legitimate configuration changes. Maintenance work takes equipment out of service. Some days are busier than others. This operational variation creates the ordinary trail that an adversary can hide in, which is why it pairs naturally with a <a href="/knowledge/advanced-user-emulation/">simulated workforce</a>.</p>
+
+<h2>Keeping variation fair</h2>
+<p>Randomness without limits produces unfair exercises. If one team draws a calm run and another draws a cascade of equipment faults, their results cannot be compared, and a participant who struggles may simply have been unlucky. Controlled variation needs boundaries.</p>
+<ul>
+<li><strong>Bounded ranges.</strong> Each source of variation should have a defined range that reflects realistic operation, not extreme failure.</li>
+<li><strong>Consistent difficulty.</strong> The total amount of disturbance in a run should stay within a band appropriate to the exercise's stated difficulty.</li>
+<li><strong>Scenario limits.</strong> Variation should never change what the adversary is permitted to do, or produce a safety outcome the scenario was not designed to include.</li>
+<li><strong>Separation from the answer.</strong> Variation should change timing, noise and context, not whether the evidence needed to detect the adversary exists.</li>
+</ul>
+
+<h2>Making randomness verifiable: commit and reveal</h2>
+<p>Variation creates a new problem for review. If a run was random, how does anyone know afterwards what was planned, what was chance and what the participants caused? And how does a participant know the variation was not adjusted after the fact to explain an outcome?</p>
+<p>A well-established answer from cryptography is a commitment scheme, often described as commit and reveal. In general terms:</p>
+<ol>
+<li><strong>Commit.</strong> Before the exercise starts, the variation for the run is fixed and a commitment to it is recorded. A commitment is a value that binds the run to that variation without disclosing it. A common construction publishes a cryptographic hash of the hidden values.</li>
+<li><strong>Run.</strong> The exercise proceeds. Participants cannot see the variation in advance, so they cannot use it as a cue.</li>
+<li><strong>Reveal.</strong> When the exercise ends, the variation is disclosed. Anyone can check that it matches the commitment made at the start.</li>
+</ol>
+<p>The property that matters is that the variation cannot be changed between commit and reveal without the mismatch being detectable. That lets a review state plainly that a pump degraded because the run's variation said it would, not because of something the participant did, and that the adversary's timing was fixed before anyone sat down.</p>
+
+<h2>What verifiable variation enables</h2>
+<ul>
+<li><strong>Honest attribution in review.</strong> The after-action review can separate planned scenario events, random operational variation and participant actions. This is a precondition for the kind of <a href="/knowledge/cyber-physical-causality/">causal review</a> described elsewhere in this knowledge centre.</li>
+<li><strong>Repeat runs with value.</strong> A team can run the same facility again and face a different plant, so a second run measures capability rather than recall.</li>
+<li><strong>Defensible comparisons.</strong> Results across teams or clients can be compared knowing that each run's variation stayed within the same bounds.</li>
+<li><strong>Trust from participants.</strong> People accept a difficult result more readily when they can see the conditions were fixed in advance.</li>
+</ul>
+
+<h2>How IronHamlet applies controlled operational entropy</h2>
+<p>Controlled operational entropy is one of IronHamlet's five capabilities and is available in the current release. Real plants are never quiet: instruments drift, equipment degrades and timings vary. IronHamlet introduces this variation deliberately, within bounds that keep each exercise fair.</p>
+<p>The variation for a run is committed when the exercise starts and revealed when it ends, so the review can show exactly what was planned, what was random and what you did. No two runs are the same, and every run can be verified. The adversary is possible in an exercise but never announced, so participants work the plant rather than wait for a cue.</p>
+
+<figure>
+<img src="/assets/img/product/exercise-start.png" width="1336" height="500" loading="lazy" alt="The start screen for an exercise at Riverbend Refinery: familiarisation, petroleum refinery, security operations lead seat, 20 minutes in real time, standard difficulty, adversary possible but never announced.">
+<figcaption><strong>In development.</strong> Starting an exercise in the next-generation workspace. The adversary is possible, never announced.</figcaption>
+</figure>
+
+<p>More detail on each capability is on the <a href="/technology/">technology page</a>, and the <a href="/platform/">platform page</a> marks what is available now and what is in development.</p>
+
+<h2>Questions to ask about any range's variation</h2>
+<ul>
+<li>Does the plant behave differently from run to run, or only the attack?</li>
+<li>Is the variation bounded so that results are comparable?</li>
+<li>Can participants know when the adversary will act?</li>
+<li>After the run, can you see what was random and what was planned?</li>
+<li>Can anyone verify that the variation was fixed before the run started?</li>
+</ul>
+
+<p>To see how a run's variation appears in an after-action review, <a href="/contact/">arrange a demonstration</a>, or read about <a href="/enterprise/">licensing IronHamlet for your team or clients</a>.</p>

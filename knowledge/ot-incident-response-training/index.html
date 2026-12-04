@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io mailto:; base-uri 'self'; object-src 'none'; media-src 'self'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>OT incident response training: a practical guide | IronHamlet</title>
+  <meta name="description" content="The OT incident response lifecycle in industry: safety first, engineering and SOC collaboration, how to exercise it and what to measure in a debrief.">
+  <link rel="canonical" href="https://ironhamlet.com/knowledge/ot-incident-response-training/">
+  <meta name="theme-color" content="#07090d">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="IronHamlet">
+  <meta property="og:title" content="OT incident response training: a practical guide | IronHamlet">
+  <meta property="og:description" content="The OT incident response lifecycle in industry: safety first, engineering and SOC collaboration, how to exercise it and what to measure in a debrief.">
+  <meta property="og:url" content="https://ironhamlet.com/knowledge/ot-incident-response-training/">
+  <meta property="og:image" content="https://ironhamlet.com/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="IronHamlet: industrial cybersecurity simulation">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/img/mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script src="/assets/js/site.js" defer></script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "OT incident response training: a practical guide", "description": "The OT incident response lifecycle in industry: safety first, engineering and SOC collaboration, how to exercise it and what to measure in a debrief.", "datePublished": "2026-11-27", "dateModified": "2026-11-27", "inLanguage": "en", "mainEntityOfPage": "https://ironhamlet.com/knowledge/ot-incident-response-training/", "author": {"@type": "Organization", "name": "IronHamlet", "url": "https://ironhamlet.com/"}, "publisher": {"@type": "Organization", "@id": "https://ironhamlet.com/#organization", "name": "IronHamlet", "url": "https://ironhamlet.com/", "logo": "https://ironhamlet.com/assets/img/apple-touch-icon.png", "description": "Proprietary industrial cybersecurity simulation platform: living, fully simulated industrial facilities for training security, OT engineering and incident response teams."}, "image": "https://ironhamlet.com/assets/img/product/exercise-client.png", "keywords": "OT incident response training, ICS incident response, industrial incident response lifecycle, OT tabletop exercise, SOC and engineering collaboration, after-action review metrics"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ironhamlet.com/"}, {"@type": "ListItem", "position": 2, "name": "Knowledge centre", "item": "https://ironhamlet.com/knowledge/"}, {"@type": "ListItem", "position": 3, "name": "OT incident response training: a practical guide", "item": "https://ironhamlet.com/knowledge/ot-incident-response-training/"}]}]}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="/" aria-label="IronHamlet home"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ihg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffbd4a"/><stop offset="1" stop-color="#ff7a3d"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="#151c27"/><path d="M15 15h10v14h14V15h10v34H39V36H25v13H15z" fill="url(#ihg)"/><path d="M25 29h14v7H25z" fill="#1a1206" opacity=".55"/></svg><span class="brand-name">IRONHAMLET</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span>Menu</button>
+      <nav id="site-nav" class="nav" aria-label="Primary">
+        <a href="/platform/">Platform</a>
+        <div class="nav-group">
+          <button class="nav-sub-toggle" type="button" aria-expanded="false" aria-controls="nav-solutions">Solutions <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul id="nav-solutions" class="nav-sub"><li><a href="/solutions/industrial-organisations/">Industrial organisations<small>SOC, control room and plant teams</small></a></li><li><a href="/solutions/cybersecurity-consultancies/">Cybersecurity consultancies<small>Client exercises and assessments</small></a></li><li><a href="/solutions/research-institutions/">Research institutions<small>Controlled, auditable experiments</small></a></li><li><a href="/solutions/training-providers/">Training providers<small>Instructor-supervised courses</small></a></li><li class="nav-sub-all"><a href="/solutions/">All solutions</a></li></ul>
+        </div>
+        <a href="/environments/">Environments</a>
+        <a href="/partners/">Partners</a>
+        <a href="/knowledge/" aria-current="page">Resources</a>
+        <a class="nav-signin" href="/login/">Sign in</a>
+        <a class="btn btn-primary btn-sm" href="/contact/?interest=demo#lead-form">Request a demo</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container narrow">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/knowledge/">Knowledge centre</a></li><li aria-current="page">OT incident response training: a practical guide</li></ol></nav>
+        <p class="eyebrow">Knowledge centre</p>
+        <h1>OT incident response training: a practical guide</h1>
+        <p class="lead">The OT incident response lifecycle in industry: safety first, engineering and SOC collaboration, how to exercise it and what to measure in a debrief.</p>
+        <p class="article-meta">Published <time datetime="2026-11-27">27 November 2026</time> &middot; 7 min read &middot; IronHamlet</p>
+      </div>
+    </section>
+
+    <section class="tight">
+      <div class="container narrow">
+        <article class="prose">
+<p>OT incident response training prepares a team to handle a cyber incident that affects, or could affect, an industrial process. It shares a vocabulary with IT incident response, but the priorities are different. In an office network, the first instinct is often to isolate a compromised host. In a plant, isolating the wrong system can stop production, blind operators or remove a safety function. This guide covers the lifecycle as it applies to operational technology, the collaboration it depends on, how to exercise it, and what to measure afterwards.</p>
+
+<h2>Safety comes first</h2>
+<p>In an industrial incident, the order of priorities is usually people, environment, plant, production and then data. Every response decision should be tested against that order. Several consequences follow.</p>
+<ul>
+<li><strong>Operations keep authority over the process.</strong> Security may recommend isolating a controller, but the decision to change how the plant runs belongs with operations and engineering, who understand what will happen to the process.</li>
+<li><strong>The safe state must be known in advance.</strong> Each unit should have a defined way to reach a safe condition, manually if necessary, and the team should know it before an incident starts.</li>
+<li><strong>Safety systems are not assumed.</strong> The TRITON (also called TRISIS) malware, discovered in 2017, targeted a safety instrumented system. Responders should consider whether the safety layer itself could be affected, and what manual measures exist if it is.</li>
+<li><strong>Precautionary shutdown is a business decision.</strong> In May 2021, Colonial Pipeline halted pipeline operations as a precaution after a ransomware attack on its business IT systems. Whether to stop a process is an operational and commercial decision, informed by security, not made by it alone.</li>
+</ul>
+
+<h2>The lifecycle in an industrial context</h2>
+<p>The familiar incident response lifecycle described in NIST SP 800-61 Revision 2 (preparation; detection and analysis; containment, eradication and recovery; post-incident activity) still applies. NIST SP 800-82, the guide to operational technology security, discusses how incident response needs to be adapted for OT. What changes is the content of each phase.</p>
+
+<h3>Preparation</h3>
+<ul>
+<li>An up-to-date inventory of controllers, workstations, network paths and remote access routes.</li>
+<li>Agreed roles: who leads, who has authority over the process, who talks to regulators and to the public.</li>
+<li>Playbooks that name the safe state and manual operating procedures for each critical unit.</li>
+<li>Known-good backups of controller logic and configuration, held offline, with a tested way to compare them against running systems.</li>
+<li>Communication routes that do not depend on the systems that might be compromised.</li>
+</ul>
+
+<h3>Detection and analysis</h3>
+<p>Detection in OT draws on two sources: the process and the network. An alarm, a trend that does not make sense, or an operator's sense that the plant is behaving oddly is as much a detection as an intrusion alert. Analysis then has to connect the two, which is the subject of <a href="/knowledge/cyber-physical-causality/">cyber-physical causality</a>. Questions at this stage include: is the process safe now, is the displayed state trustworthy, and what has changed in the control system?</p>
+
+<h3>Containment</h3>
+<p>Containment in OT is a negotiation between security and the process. Options range from blocking a remote access route at the boundary, to isolating an engineering workstation, to moving a unit to manual control. Each has an operational cost. Good containment stops the adversary's ability to act while keeping operators able to see and control the plant.</p>
+
+<h3>Eradication and recovery</h3>
+<p>Recovery means restoring trustworthy control. That includes verifying controller logic and set points against known-good references, rebuilding compromised workstations, and returning the process to normal operation under engineering supervision. It is often slower than in IT, because each step is checked against the process.</p>
+
+<h3>Post-incident activity</h3>
+<p>The review should establish what happened, why it was possible, how quickly the team understood it and what will change. In industrial organisations, that often includes engineering changes as well as security ones.</p>
+
+<h2>Engineering and the SOC have to work together</h2>
+<p>Most organisations split OT incident response across two groups with different training and language. The security operations centre understands threat behaviour, telemetry and investigation. Operations and engineering understand the process, the control system and the consequences of acting on it. Neither can handle an industrial incident alone.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr><th>Question during an incident</th><th>Usually answered by</th></tr>
+</thead>
+<tbody>
+<tr><td>Is the plant safe right now?</td><td>Operations</td></tr>
+<tr><td>Which network activity is unusual?</td><td>Security operations</td></tr>
+<tr><td>Was this change planned?</td><td>Engineering and shift records</td></tr>
+<tr><td>What happens if we isolate this system?</td><td>Engineering and operations</td></tr>
+<tr><td>Is the adversary still present?</td><td>Security operations</td></tr>
+<tr><td>Do we stop production?</td><td>Plant leadership, informed by both</td></tr>
+</tbody>
+</table></div>
+<p>Training that puts only one group in the room misses the hardest part: the hand-offs between them.</p>
+
+<h2>How to run OT incident response training</h2>
+<h3>Tabletop exercises</h3>
+<p>Tabletops are cheap and good for testing roles, authority and communication. Their weakness is that the process does not answer back. The facilitator decides what happens, and participants can describe actions they would struggle to perform.</p>
+<h3>Hands-on exercises on a simulated plant</h3>
+<p>A simulated plant adds what tabletops lack: a process that keeps running, real telemetry to search, and consequences that develop over time. Participants have to find the evidence themselves and make decisions while the clock runs. See <a href="/knowledge/industrial-cyber-range-architecture/">industrial cyber range architecture</a> for what such an environment needs.</p>
+<h3>Practical design tips</h3>
+<ul>
+<li>Put an operations seat and a security seat in the same exercise, with separate views, so they must communicate.</li>
+<li>Do not announce the adversary or its timing.</li>
+<li>Include ordinary activity, so analysts must distinguish benign work from malicious action. See <a href="/knowledge/advanced-user-emulation/">advanced user emulation</a>.</li>
+<li>Vary the plant between runs, so repeat exercises measure capability rather than memory. See <a href="/knowledge/operational-entropy/">operational entropy</a>.</li>
+<li>Run the exercise to its end even when the team falls behind. Recovering from a poor start is a skill too.</li>
+</ul>
+
+<h2>Metrics for the debrief</h2>
+<p>Scores are less useful than intervals and decisions. Measures worth recording, if your environment supports them:</p>
+<dl>
+<dt>Time to first evidence</dt>
+<dd>When evidence of the adversary was first available to the team, whether or not anyone saw it.</dd>
+<dt>Time to detection</dt>
+<dd>When someone first recognised the activity as suspicious. The gap from first evidence is often the most instructive number in the review.</dd>
+<dt>Time to shared understanding</dt>
+<dd>When operations and security agreed on what was happening.</dd>
+<dt>Time to a safe decision</dt>
+<dd>When the team took an action that protected the process.</dd>
+<dt>Process impact</dt>
+<dd>What happened to safety, product and production during the incident.</dd>
+<dt>Decision quality</dt>
+<dd>Whether each containment decision considered its effect on the process, and whether it was taken by someone with the authority to take it.</dd>
+<dt>False positives handled</dt>
+<dd>Benign events that were investigated and correctly ruled out without disrupting operations.</dd>
+</dl>
+
+<h2>Where IronHamlet fits</h2>
+<p>IronHamlet runs complete simulated industrial facilities in the browser, each with a running process, safety systems that act independently of the basic control system, an industrial network whose traffic is captured for investigation, and a simulated workforce. Participants take the seat of a shift supervisor in the control room or a security operations lead, and what they can see and do follows the role. An adversary may act, and participants are never told when.</p>
+<p>When the exercise ends, it is assessed and saved, with an after-action review that links the adversary's actions, their effect on the plant and the decisions of each person. Details of what is available now are on the <a href="/platform/">platform page</a>, and the ten production facilities are on the <a href="/environments/">environments page</a>.</p>
+
+<figure>
+<img src="/assets/img/product/exercise-client.png" width="1600" height="830" loading="lazy" alt="An IronHamlet exercise at an automotive assembly line, seen from the shift supervisor's seat: a 3D view of the plant, live control-system values and controller state, the event timeline and the simulated personnel on shift.">
+<figcaption><strong>Available.</strong> The current exercise client: plant view, live values, timeline and personnel.</figcaption>
+</figure>
+
+<p>To exercise incident response with your operations and security teams together, <a href="/enterprise/">read about enterprise licensing</a> or <a href="/contact/">arrange a demonstration</a>.</p>
+        </article>
+        <aside class="related" aria-label="Related articles">
+          <h2 class="u-fs-15">More from the knowledge centre</h2>
+          <ul><li><a href="/knowledge/industrial-cyber-range-architecture/">Industrial cyber range architecture explained</a></li><li><a href="/knowledge/cyber-physical-causality/">Cyber-physical causality: from packet to process</a></li><li><a href="/knowledge/operational-entropy/">Operational entropy in cyber range exercises</a></li></ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cta">
+        <p><strong>Prepare for the industrial incident you have not had yet.</strong>Request a demonstration, discuss a pilot, or join the early-access list and we will tell you when access opens.</p>
+        <div class="cta-row"><a class="btn btn-primary btn-sm" href="/contact/?interest=demo#lead-form">Request a demo</a><a class="btn btn-ghost btn-sm" href="/contact/?interest=early-access#lead-form">Join the early-access list</a></div>
+      </div>
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="/" aria-label="IronHamlet home"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ihg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffbd4a"/><stop offset="1" stop-color="#ff7a3d"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="#151c27"/><path d="M15 15h10v14h14V15h10v34H39V36H25v13H15z" fill="url(#ihg)"/><path d="M25 29h14v7H25z" fill="#1a1206" opacity=".55"/></svg><span class="brand-name">IRONHAMLET</span></a>
+          <p class="about">Industrial cyber simulation, experimentation and readiness, on fully simulated plants. No real plant is ever connected.</p>
+        </div>
+        <div>
+          <h2>Platform</h2>
+          <ul>
+            <li><a href="/platform/">Capabilities</a></li>
+            <li><a href="/environments/">Environments</a></li>
+            <li><a href="/technology/">Technology</a></li>
+            <li><a href="/knowledge/">Knowledge centre</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Solutions</h2>
+          <ul>
+            <li><a href="/solutions/industrial-organisations/">Industrial organisations</a></li>
+            <li><a href="/solutions/cybersecurity-consultancies/">Consultancies</a></li>
+            <li><a href="/solutions/research-institutions/">Research institutions</a></li>
+            <li><a href="/solutions/training-providers/">Training providers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Company</h2>
+          <ul>
+            <li><a href="/partners/">Partner programme</a></li>
+            <li><a href="/enterprise/">Licensing</a></li>
+            <li><a href="/individual/">Individual access</a></li>
+            <li><a href="/contact/">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Support and legal</h2>
+          <ul>
+            <li><a href="/support/">LIFELINE support</a></li>
+            <li><a href="/login/">Sign in</a></li>
+            <li><a href="/privacy/">Privacy</a></li>
+            <li><a href="/terms/">Terms</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="legal">
+        <span>&copy; <span id="year">2026</span> IronHamlet. All facilities, companies and people in IronHamlet exercises are fictional.</span>
+        <span>Simulated environments only. Not connected to any real plant.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

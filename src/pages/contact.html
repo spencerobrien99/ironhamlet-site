@@ -1,0 +1,98 @@
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Contact</p>
+        <h1>Talk to us.</h1>
+        <p class="lead">Request a demonstration, discuss a pilot, ask about partnering, or join the early-access list. We reply by email.</p>
+      </div>
+    </section>
+
+    <section class="tight">
+      <div class="container split top form-first">
+        <form id="lead-form" class="form" action="mailto:spencer@ironhamlet.com" method="post" enctype="text/plain" data-endpoint="https://formspree.io/f/mrpqaqvn" data-mailto="spencer@ironhamlet.com" novalidate aria-describedby="form-required-note">
+          <p id="form-required-note" class="fineprint full u-m0">Fields marked <span aria-hidden="true">*</span><span class="sr-only">with an asterisk</span> are required.</p>
+          <div class="field">
+            <label for="f-name">Full name <span class="req" aria-hidden="true">*</span></label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="120" aria-describedby="f-name-err">
+            <p id="f-name-err" class="field-err" hidden></p>
+          </div>
+          <div class="field">
+            <label for="f-email">Business email <span class="req" aria-hidden="true">*</span></label>
+            <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="160" aria-describedby="f-email-err">
+            <p id="f-email-err" class="field-err" hidden></p>
+          </div>
+          <div class="field">
+            <label for="f-org">Company / organization <span class="opt">(optional)</span></label>
+            <input id="f-org" name="organization" type="text" autocomplete="organization" maxlength="160">
+          </div>
+          <div class="field">
+            <label for="f-interest">I am interested in <span class="req" aria-hidden="true">*</span></label>
+            <select id="f-interest" name="interest" required aria-describedby="f-interest-err">
+              <option value="">Select one</option>
+              <option value="Demonstration">Request a demonstration</option>
+              <option value="Pilot">Discuss a guided pilot</option>
+              <option value="Partnership">Partner with IronHamlet</option>
+              <option value="Early access">Join the early-access list</option>
+              <option value="Enterprise licensing">Enterprise or team licensing</option>
+              <option value="Consultancy licensing">Consultancy licensing</option>
+              <option value="Training provider">Training-provider licensing</option>
+              <option value="Research collaboration">Research collaboration</option>
+              <option value="Individual access">Individual access</option>
+              <option value="Support">Support</option>
+              <option value="General inquiry">General inquiry</option>
+            </select>
+            <p id="f-interest-err" class="field-err" hidden></p>
+          </div>
+          <div class="field">
+            <label for="f-size">Team size <span class="opt">(optional)</span></label>
+            <select id="f-size" name="team_size">
+              <option value="">Select</option>
+              <option>1 to 5</option>
+              <option>6 to 15</option>
+              <option>16 or more</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-contact">Preferred contact method <span class="opt">(optional)</span></label>
+            <select id="f-contact" name="contact_method">
+              <option value="">No preference</option>
+              <option value="Email">Email</option>
+              <option value="Video call">Video call (we will email to schedule)</option>
+              <option value="Phone">Phone (add your number to the message)</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="f-msg">Message <span class="opt">(optional)</span></label>
+            <textarea id="f-msg" name="message" maxlength="3000" aria-describedby="f-msg-hint"></textarea>
+            <p id="f-msg-hint" class="fineprint u-mt-6">Your goals, team size, the industries you work in, or your question. Please do not include passwords or sensitive system details.</p>
+          </div>
+          <div class="hp" aria-hidden="true">
+            <label for="f-website">Website</label>
+            <input id="f-website" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <div class="field full consent">
+            <input id="f-consent" name="consent" type="checkbox" value="yes" required aria-describedby="f-consent-err">
+            <label for="f-consent">I agree that IronHamlet may use these details to respond to my request, as described in the <a href="/privacy/">privacy notice</a>. <span class="req" aria-hidden="true">*</span></label>
+            <p id="f-consent-err" class="field-err" hidden></p>
+          </div>
+          <div class="full">
+            <button class="btn btn-primary" type="submit">Send request</button>
+            <p class="fineprint u-mt-10">Prefer email? Write to <a href="mailto:spencer@ironhamlet.com?subject=IronHamlet%20inquiry">spencer@ironhamlet.com</a>.</p>
+          </div>
+          <div id="form-status" class="form-status full" role="status" aria-live="polite" tabindex="-1"></div>
+        </form>
+
+        <div>
+          <div class="card reveal">
+            <h2 class="u-fs-15">What happens next</h2>
+            <ul class="checks u-mt-14">
+              <li>We reply by email.</li>
+              <li>For a demonstration, we arrange a video call and walk you through a recorded run of a real exercise.</li>
+              <li>Guided pilots are scoped and arranged individually.</li>
+              <li>For licensing or partnership, we confirm scope and terms in writing.</li>
+              <li>Joining the early-access list means we email you when access opens. Nothing else.</li>
+            </ul>
+          </div>
+          <p class="muted u-mt-20">No prices are published. Licensing and pilots are quoted individually.</p>
+        </div>
+      </div>
+    </section>

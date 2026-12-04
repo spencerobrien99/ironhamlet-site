@@ -3,237 +3,221 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>IronHamlet Platform | Exercise Environment and Capabilities</title>
-  <meta name="description" content="The IronHamlet exercise environment: a simulated water-treatment process, OpenPLC controller, FUXA operator HMI, attack scenarios, OpenSearch security telemetry, reset to known-good, and after-action reporting.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io mailto:; base-uri 'self'; object-src 'none'; media-src 'self'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>ICS cyber range platform: capabilities | IronHamlet</title>
+  <meta name="description" content="What the IronHamlet ICS cyber range does today and what is planned: environments, FREESTYLE, WATCHTOWER, NETMAP, COACH and after-action evidence.">
   <link rel="canonical" href="https://ironhamlet.com/platform/">
-  <meta name="theme-color" content="#0c141d">
+  <meta name="theme-color" content="#07090d">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="IronHamlet">
-  <meta property="og:title" content="IronHamlet Platform | Exercise Environment and Capabilities">
-  <meta property="og:description" content="The IronHamlet exercise environment: a simulated water-treatment process, OpenPLC controller, FUXA operator HMI, attack scenarios, OpenSearch security telemetry, reset to known-good, and after-action reporting.">
+  <meta property="og:title" content="ICS cyber range platform: capabilities | IronHamlet">
+  <meta property="og:description" content="What the IronHamlet ICS cyber range does today and what is planned: environments, FREESTYLE, WATCHTOWER, NETMAP, COACH and after-action evidence.">
   <meta property="og:url" content="https://ironhamlet.com/platform/">
   <meta property="og:image" content="https://ironhamlet.com/assets/img/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="IronHamlet: industrial cybersecurity exercises on a live plant">
+  <meta property="og:image:alt" content="IronHamlet: industrial cybersecurity simulation">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="IronHamlet Platform | Exercise Environment and Capabilities">
-  <meta name="twitter:description" content="The IronHamlet exercise environment: a simulated water-treatment process, OpenPLC controller, FUXA operator HMI, attack scenarios, OpenSearch security telemetry, reset to known-good, and after-action reporting.">
-  <meta name="twitter:image" content="https://ironhamlet.com/assets/img/og-image.png">
-  <link rel="icon" href="../assets/img/mark.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/css/site.css">
+  <link rel="icon" href="/assets/img/mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script src="/assets/js/site.js" defer></script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://ironhamlet.com/#organization", "name": "IronHamlet", "url": "https://ironhamlet.com/", "logo": "https://ironhamlet.com/assets/img/apple-touch-icon.png", "description": "Proprietary industrial cybersecurity simulation platform: living, fully simulated industrial facilities for training security, OT engineering and incident response teams."}, {"@type": "SoftwareApplication", "@id": "https://ironhamlet.com/#software", "name": "IronHamlet", "applicationCategory": "SecurityApplication", "operatingSystem": "Web browser (current desktop browser)", "url": "https://ironhamlet.com/platform/", "publisher": {"@id": "https://ironhamlet.com/#organization"}, "description": "Industrial cyber simulation, experimentation and readiness platform: complete simulated industrial facilities with a running process, simulated personnel and industrial network telemetry, for detecting, investigating and recovering from cyber attacks. Licensed to organisations.", "featureList": ["Simulated industrial facilities across ten sectors", "Attack scenarios with physical consequences and recovery", "SOC investigation workspace with network detections", "Network topology view", "Unscored on-demand practice sessions", "Team roles: SOC lead, control room, plant management, instructor, observer", "After-action evidence and reports", "Multi-tenant organisations", "Automatic environment teardown"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ironhamlet.com/"}, {"@type": "ListItem", "position": 2, "name": "ICS cyber range platform: capabilities", "item": "https://ironhamlet.com/platform/"}]}]}
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-
   <header class="site-header">
     <div class="container">
-      <a class="brand" href="../" aria-label="IronHamlet home">
-        <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="10" fill="#16222e"/><path d="M14 14h11v14h14V14h11v36H39V36H25v14H14z" fill="#2b7bcc"/><path d="M25 28h14v8H25z" fill="#5ea6ee"/></svg>
-        <span class="brand-name">IRONHAMLET</span>
-      </a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <a class="brand" href="/" aria-label="IronHamlet home"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ihg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffbd4a"/><stop offset="1" stop-color="#ff7a3d"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="#151c27"/><path d="M15 15h10v14h14V15h10v34H39V36H25v13H15z" fill="url(#ihg)"/><path d="M25 29h14v7H25z" fill="#1a1206" opacity=".55"/></svg><span class="brand-name">IRONHAMLET</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span>Menu</button>
       <nav id="site-nav" class="nav" aria-label="Primary">
-        <a href="../platform/" aria-current="page">Platform</a>
-        <a href="../#how-it-works">How It Works</a>
-        <a href="../pilot/">Pilot Program</a>
-        <a class="btn btn-primary" href="../contact/">Request a Quote</a>
+        <a href="/platform/" aria-current="page">Platform</a>
+        <div class="nav-group">
+          <button class="nav-sub-toggle" type="button" aria-expanded="false" aria-controls="nav-solutions">Solutions <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul id="nav-solutions" class="nav-sub"><li><a href="/solutions/industrial-organisations/">Industrial organisations<small>SOC, control room and plant teams</small></a></li><li><a href="/solutions/cybersecurity-consultancies/">Cybersecurity consultancies<small>Client exercises and assessments</small></a></li><li><a href="/solutions/research-institutions/">Research institutions<small>Controlled, auditable experiments</small></a></li><li><a href="/solutions/training-providers/">Training providers<small>Instructor-supervised courses</small></a></li><li class="nav-sub-all"><a href="/solutions/">All solutions</a></li></ul>
+        </div>
+        <a href="/environments/">Environments</a>
+        <a href="/partners/">Partners</a>
+        <a href="/knowledge/">Resources</a>
+        <a class="nav-signin" href="/login/">Sign in</a>
+        <a class="btn btn-primary btn-sm" href="/contact/?interest=demo#lead-form">Request a demo</a>
       </nav>
     </div>
   </header>
-
   <main id="main">
     <section class="page-hero">
       <div class="container">
         <p class="eyebrow">Platform</p>
-        <h1>One exercise environment, three views of the same incident.</h1>
-        <p class="lead">Participants see the plant the way a real control room does: the process itself, the control layer that runs it, and the evidence left behind on the network.</p>
+        <h1>What IronHamlet does today, and what comes next.</h1>
+        <p class="lead">Every capability on this page carries its status. Implemented means it is in the platform now. In development and Planned items are not released, and dates are targets, not commitments.</p>
+        <div class="legend u-mt-22"><span class="tag tag-live">Implemented</span> in the platform today <span class="tag tag-dev">In development</span> being built, not released <span class="tag tag-plan">Planned</span> on the roadmap</div>
       </div>
     </section>
 
-    <section>
+    <section class="tight">
       <div class="container split">
-        <figure class="shot">
-          <div class="frame">
-            <div class="bar" aria-hidden="true"><span></span><span></span><span></span></div>
-            <img src="../assets/img/exercise-console.png" width="1440" height="1000" loading="lazy" alt="IronHamlet exercise console showing the incident chooser with two scenarios, a Launch Scenario control, and a Reset / Verify Plant control.">
-          </div>
-          <figcaption>The exercise console, where the instructor selects an incident, launches it against the running plant, and returns the plant to a verified known-good state.</figcaption>
+        <figure class="frame reveal">
+          <div class="frame-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+          <img src="/assets/img/product/exercise-start.png" width="1336" height="500" alt="The start screen for an exercise at Riverbend Refinery: familiarisation, petroleum refinery, security operations lead seat, 20 minutes in real time, standard difficulty, adversary possible but never announced.">
+          <figcaption><span class="tag tag-dev">In development</span> Starting an exercise in the next-generation workspace, shown with development data.</figcaption>
         </figure>
         <div>
-          <p class="eyebrow">What participants work with</p>
-          <h2>The process, the controller, and the evidence.</h2>
-          <ul class="checks">
-            <li><strong>The process:</strong> a two-tank water-treatment plant with level instrumentation, fill and discharge valves, and safety interlocks, rendered in 3D.</li>
-            <li><strong>The control layer:</strong> compiled PLC logic running the plant over Modbus TCP, with an operator HMI showing levels, valve states, alarms, and messages.</li>
-            <li><strong>The evidence layer:</strong> captured industrial network traffic in a searchable store, plus a run record and after-action report for every scenario.</li>
+          <h2>A complete industrial incident, end to end.</h2>
+          <p class="lead">A plant that keeps running, a network that records what crosses it, people on shift, the seats your team actually sits in, and a review of every decision.</p>
+          <div class="cta-row u-mt-22"><a class="btn btn-primary" href="/contact/?interest=demo#lead-form">Request a demo <span class="arrow" aria-hidden="true">&rarr;</span></a><a class="btn btn-ghost" href="/environments/">Environments</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="container narrow">
+        <div class="section-head">
+          <p class="eyebrow">Capabilities and status</p>
+          <h2>Implemented versus planned.</h2>
+        </div>
+
+        <div class="status-group">
+          <h3>Simulation</h3>
+          <ul class="status-list">
+            <li><div><b>Industrial facility simulations</b><span class="d">Refinery, water treatment, power generation, substation, chemical, food and beverage, pharmaceutical, automotive, semiconductor and data centre sites, each with a running process, safety systems, a network and a workforce.</span></div><span class="tag tag-live">Implemented</span></li>
+            <li><div><b>Attack scenarios with physical consequences</b><span class="d">Attacks change what the plant does, and the exercise continues through recovery.</span></div><span class="tag tag-live">Implemented</span></li>
+            <li><div><b>Simulated workforce</b><span class="d">Named staff with roles, locations and shifts, who hand over and leave an ordinary operational trail.</span></div><span class="tag tag-live">Implemented</span></li>
+            <li><div><b>Controlled variation</b><span class="d">Faults, noise and timing vary between runs; the variation is fixed at the start and revealed afterwards.</span></div><span class="tag tag-live">Implemented</span></li>
+            <li><div><b>Environmental realism</b><span class="d">Weather and time-of-day presentation that reflects conditions at the site.</span></div><span class="tag tag-dev">In development</span></li>
+            <li><div><b>More facilities and variants</b><span class="d">New sites and deeper variants built from the same validated component library.</span></div><span class="tag tag-dev">In development</span></li>
+          </ul>
+        </div>
+
+        <div class="status-group">
+          <h3>Investigation and detection</h3>
+          <ul class="status-list">
+            <li><div><b>WATCHTOWER analyst workspace</b><span class="d">The SOC seat's workspace: search and filter network telemetry captured during the exercise, with dashboards and a timeline.</span></div><span class="tag tag-live">Implemented</span></li>
+            <li><div><b>Native network detections</b><span class="d">Network security monitoring and intrusion detection alerts raised from exercise traffic.</span></div><span class="tag tag-live">Implemented</span></li>
+            <li><div><b>NETMAP network topology</b><span class="d">A map of the hosts, zones and conversations on the exercise network.</span></div><span class="tag tag-live">Implemented</span></li>
+            <li><div><b>Event timeline with provenance</b><span class="d">Every event records its time, source and evidence, from shift handovers to process alarms.</span></div><span class="tag tag-live">Implemented</span></li>
+            <li><div><b>Your own detection content</b><span class="d">Testing detection rules you bring against exercise traffic.</span></div><span class="tag tag-plan">Planned</span></li>
+          </ul>
+        </div>
+
+        <div class="status-group">
+          <h3>Exercises and practice</h3>
+          <ul class="status-list">
+            <li><div><b>Assessed exercises</b><span class="d">Exercises are assessed and saved when they end, including when time runs out.</span></div><span class="tag tag-live">Implemented</span></li>
+            <li><div><b>FREESTYLE sessions</b><span class="d">Unscored, on-demand sessions from 10 minutes to 2 hours.</span></div><span class="tag tag-live">Implemented</span></li>
+            <li><div><b>After-action evidence and reports</b><span class="d">What happened on the network, in the process and in each seat, with the evidence behind it.</span></div><span class="tag tag-live">Implemented</span></li>
+            <li><div><b>COACH defensive assistant</b><span class="d">Deterministic guidance on defensive practice. Off by default and never available in assessed exercises.</span></div><span class="tag tag-live">Implemented</span></li>
+            <li><div><b>Guided familiarisation</b><span class="d">A 20-minute first exercise to learn the workspace while the plant runs.</span></div><span class="tag tag-live">Implemented</span></li>
+          </ul>
+        </div>
+
+        <div class="status-group">
+          <h3>Teams and administration</h3>
+          <ul class="status-list">
+            <li><div><b>Roles and seats</b><span class="d">SOC lead, control room and plant management seats, plus instructor and observer roles. What you see and can do follows the role.</span></div><span class="tag tag-live">Implemented</span></li>
+            <li><div><b>Multi-tenant organisations</b><span class="d">Each organisation has its own members and a private, isolated environment.</span></div><span class="tag tag-live">Implemented</span></li>
+            <li><div><b>Automatic environment teardown</b><span class="d">Exercise environments are removed automatically when they end.</span></div><span class="tag tag-live">Implemented</span></li>
+            <li><div><b>Browser delivery and account security</b><span class="d">Runs in a current desktop browser. Sign-in with multi-factor authentication.</span></div><span class="tag tag-live">Implemented</span></li>
+            <li><div><b>Next-generation workspace</b><span class="d">A faster, fully web-native workspace with security operations, communications and personnel views.</span></div><span class="tag tag-dev">In development</span></li>
+            <li><div><b>LIFELINE in-product help</b><span class="d">Help that explains the workspace and checks the platform. It never gives scenario answers.</span></div><span class="tag tag-dev">In development</span></li>
+          </ul>
+        </div>
+
+        <div class="status-group">
+          <h3>Access</h3>
+          <ul class="status-list">
+            <li><div><b>Organisation licensing</b><span class="d">Scoped and quoted individually. Demonstrations and guided pilots are arranged individually.</span></div><span class="tag tag-live">On request</span></li>
+            <li><div><b>Self-service sign-up</b><span class="d">Online registration and access for individuals and small teams.</span></div><span class="tag tag-plan">Coming 2027</span></li>
+            <li><div><b>Cloud marketplace purchasing</b><span class="d">Purchasing through a cloud marketplace, subject to listing approval.</span></div><span class="tag tag-plan">Planned</span></li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section class="alt">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">Capabilities</p>
-          <h2>What the platform does today.</h2>
-          <p class="lead">Each capability below is implemented in the current release and has been exercised on the running plant.</p>
-        </div>
-        <div class="grid-2" style="gap:0 56px">
-          <div>
-            <div class="feature">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18"/></svg></div>
-              <div>
-                <h3>Browser-accessible exercises</h3>
-                <p>The operator HMI, the exercise console, and the investigation tools all open in a standard web browser.</p>
-                <p class="benefit"><b>For your team:</b> no plant hardware or specialist software to install on participant machines.</p>
-              </div>
-            </div>
-            <div class="feature">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 3v10a3 3 0 0 0 3 3h0a3 3 0 0 0 3-3V3M15 9h3v12M6 21h6"/></svg></div>
-              <div>
-                <h3>Simulated industrial process</h3>
-                <p>A two-tank water-treatment plant with an intake tank and a distribution tank. Levels rise and fall and valves cycle under closed-loop control.</p>
-                <p class="benefit"><b>For your team:</b> practice reading a process that behaves like a process, not a scripted animation.</p>
-              </div>
-            </div>
-            <div class="feature">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="1"/><path d="M9 7h6M9 11h6M9 15h3"/></svg></div>
-              <div>
-                <h3>OpenPLC controller interactions</h3>
-                <p>The plant is run by compiled control logic on an OpenPLC runtime over Modbus TCP, including interlocks that correct unsafe valve states.</p>
-                <p class="benefit"><b>For your team:</b> see how real control logic responds when an attacker issues commands it would never issue itself.</p>
-              </div>
-            </div>
-            <div class="feature">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M7 12l3-3 3 2 4-4M8 20h8"/></svg></div>
-              <div>
-                <h3>FUXA operator HMI</h3>
-                <p>A browser-based operator display with tank levels, valve states, a process-flow schematic, alarms, and a live incident message feed.</p>
-                <p class="benefit"><b>For your team:</b> the operator's view is part of the exercise, including when that view is the target.</p>
-              </div>
-            </div>
-          </div>
-          <div>
-            <div class="feature">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M12 8v5M12 16h.01"/></svg></div>
-              <div>
-                <h3>Attack and investigation workflows</h3>
-                <p>Instructor-launched scenarios run against the live plant. An isolated, browser-launched attacker workspace is available for guided offensive demonstrations.</p>
-                <p class="benefit"><b>For your team:</b> rehearse the full loop from symptom to evidence to recommendation.</p>
-              </div>
-            </div>
-            <div class="feature">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5M8 11h6"/></svg></div>
-              <div>
-                <h3>OpenSearch security telemetry</h3>
-                <p>Modbus and network traffic is captured with Zeek during each run and shipped into OpenSearch, where it can be queried and filtered in a dashboard.</p>
-                <p class="benefit"><b>For your team:</b> investigate with the same kind of evidence an OT security team relies on.</p>
-              </div>
-            </div>
-            <div class="feature">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4"/></svg></div>
-              <div>
-                <h3>Scenario execution and reset</h3>
-                <p>Scenarios launch from the exercise console. Reset independently checks valves, levels, and controller health, and returns the plant to a known-good state.</p>
-                <p class="benefit"><b>For your team:</b> every incident starts from the same verified baseline.</p>
-              </div>
-            </div>
-            <div class="feature">
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg></div>
-              <div>
-                <h3>Structured after-action reporting</h3>
-                <p>Each run produces an after-action report: an executive summary, the exercise timeline, the attack and controller response, MITRE ATT&amp;CK for ICS mapping, scoring, and an instructor assessment checklist.</p>
-                <p class="benefit"><b>For your team:</b> a written record that anchors the debrief and outlasts the day.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <section>
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">After-action report</p>
-          <h2>Separating what the attacker did from what the process suffered.</h2>
-          <p class="lead">A write that is accepted by the controller is not the same as a plant that was harmed. The after-action report keeps the two apart, so the team's conclusions rest on evidence.</p>
-        </div>
-        <div class="grid-3">
-          <div class="card">
-            <h3>Executive summary</h3>
-            <p>Whether the attack was accepted at the protocol level, whether any process consequence was observed, and how the controller responded.</p>
-          </div>
-          <div class="card">
-            <h3>Timeline and evidence</h3>
-            <p>Exercise messages in the order they fired, the attempted attack, the controller's correction, and the captured network evidence.</p>
-          </div>
-          <div class="card">
-            <h3>Scoring and assessment</h3>
-            <p>Objective criteria computed from the run record, kept separate from instructor-assessed decision quality.</p>
-          </div>
+      <div class="container split flip">
+        <figure class="reveal">
+          <div class="illus"><img src="/assets/img/illustrations/netmap.svg" width="800" height="520" loading="lazy" alt="Illustration of a network topology map: enterprise, DMZ, supervisory and control zones with hosts and links, and an unknown host in the control zone flagged in red."></div>
+          <figcaption><span class="tag tag-illus">Illustrative</span> A drawing of a network map, not a product screenshot.</figcaption>
+        </figure>
+        <div>
+          <p class="eyebrow">Built for honest evidence</p>
+          <h2>Trustworthy by construction.</h2>
+          <ul class="checks u-mt-22">
+            <li>Every exercise is clearly labelled as simulated. No real plant is connected.</li>
+            <li>Assessments are saved when the exercise ends, including when time runs out.</li>
+            <li>Random variation is fixed at the start and revealed at the end.</li>
+            <li>COACH is never available in an assessed exercise.</li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <section class="dark">
-      <div class="container split">
-        <div>
-          <p class="eyebrow">Current scope</p>
-          <h2>What to expect from this release.</h2>
-          <p class="lead">IronHamlet is early-stage. These are the boundaries of what we offer today.</p>
-        </div>
-        <ul class="checks">
-          <li>One standard exercise plant: a two-tank water-treatment process.</li>
-          <li>Two primary scenarios: unauthorized command and manipulation of view.</li>
-          <li>Exercises are instructor-facilitated. Self-service operation is not offered.</li>
-          <li>Delivery logistics, including remote or on-site facilitation, are agreed for each engagement.</li>
-        </ul>
-      </div>
-    </section>
-
-<section class="cta-band">
+    <section class="tight">
       <div class="container">
-        <div>
-          <h2>See IronHamlet run.</h2>
-          <p>Request a guided demonstration of the plant, a live scenario, and the after-action report.</p>
+        <div class="cta-band reveal">
+          <div><h2>See it on a running plant.</h2><p>We walk you through a recorded run of a real exercise, or scope a guided pilot for your team.</p></div>
+          <div class="cta-row"><a class="btn btn-primary" href="/contact/?interest=demo#lead-form">Request a demo <span class="arrow" aria-hidden="true">&rarr;</span></a><a class="btn btn-ghost" href="/contact/?interest=pilot#lead-form">Discuss a pilot</a></div>
         </div>
-        <a class="btn btn-primary" href="../contact/">Request a Quote</a>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container">
-      <div>
-        <a class="brand" href="../" aria-label="IronHamlet home">
-          <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="10" fill="#16222e"/><path d="M14 14h11v14h14V14h11v36H39V36H25v14H14z" fill="#2b7bcc"/><path d="M25 28h14v8H25z" fill="#5ea6ee"/></svg>
-          <span class="brand-name">IRONHAMLET</span>
-        </a>
-        <p style="margin-top:14px">Instructor-led industrial cybersecurity exercises on a live, PLC-controlled process.</p>
+      <div class="footer-cta">
+        <p><strong>Prepare for the industrial incident you have not had yet.</strong>Request a demonstration, discuss a pilot, or join the early-access list and we will tell you when access opens.</p>
+        <div class="cta-row"><a class="btn btn-primary btn-sm" href="/contact/?interest=demo#lead-form">Request a demo</a><a class="btn btn-ghost btn-sm" href="/contact/?interest=early-access#lead-form">Join the early-access list</a></div>
       </div>
-      <div>
-        <h4>Product</h4>
-        <ul>
-          <li><a href="../platform/">Platform</a></li>
-          <li><a href="../#how-it-works">How It Works</a></li>
-          <li><a href="../pilot/">Pilot Program</a></li>
-        </ul>
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="/" aria-label="IronHamlet home"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ihg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffbd4a"/><stop offset="1" stop-color="#ff7a3d"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="#151c27"/><path d="M15 15h10v14h14V15h10v34H39V36H25v13H15z" fill="url(#ihg)"/><path d="M25 29h14v7H25z" fill="#1a1206" opacity=".55"/></svg><span class="brand-name">IRONHAMLET</span></a>
+          <p class="about">Industrial cyber simulation, experimentation and readiness, on fully simulated plants. No real plant is ever connected.</p>
+        </div>
+        <div>
+          <h2>Platform</h2>
+          <ul>
+            <li><a href="/platform/">Capabilities</a></li>
+            <li><a href="/environments/">Environments</a></li>
+            <li><a href="/technology/">Technology</a></li>
+            <li><a href="/knowledge/">Knowledge centre</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Solutions</h2>
+          <ul>
+            <li><a href="/solutions/industrial-organisations/">Industrial organisations</a></li>
+            <li><a href="/solutions/cybersecurity-consultancies/">Consultancies</a></li>
+            <li><a href="/solutions/research-institutions/">Research institutions</a></li>
+            <li><a href="/solutions/training-providers/">Training providers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Company</h2>
+          <ul>
+            <li><a href="/partners/">Partner programme</a></li>
+            <li><a href="/enterprise/">Licensing</a></li>
+            <li><a href="/individual/">Individual access</a></li>
+            <li><a href="/contact/">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Support and legal</h2>
+          <ul>
+            <li><a href="/support/">LIFELINE support</a></li>
+            <li><a href="/login/">Sign in</a></li>
+            <li><a href="/privacy/">Privacy</a></li>
+            <li><a href="/terms/">Terms</a></li>
+          </ul>
+        </div>
       </div>
-      <div>
-        <h4>Contact</h4>
-        <ul>
-          <li><a href="../contact/">Request a Quote</a></li>
-          <li><a href="../privacy/">Privacy</a></li>
-        </ul>
+      <div class="legal">
+        <span>&copy; <span id="year">2026</span> IronHamlet. All facilities, companies and people in IronHamlet exercises are fictional.</span>
+        <span>Simulated environments only. Not connected to any real plant.</span>
       </div>
-      <p class="legal">&copy; <span id="year">2026</span> IronHamlet. OpenPLC, FUXA, OpenSearch, and MITRE ATT&amp;CK are the property of their respective owners and are referenced descriptively.</p>
     </div>
   </footer>
-  <script src="../assets/js/site.js" defer></script>
 </body>
 </html>

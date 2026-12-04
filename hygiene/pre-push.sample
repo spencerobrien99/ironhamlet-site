@@ -1,0 +1,63 @@
+#!/usr/bin/env bash
+# Pre-push guard for this PUBLIC repository. TEMPLATE: not active until installed.
+#
+# Install (once per clone; hooks are local and are never pushed):
+#     cp hygiene/pre-push.sample "$(git rev-parse --git-common-dir)/hooks/pre-push"
+#     chmod +x "$(git rev-parse --git-common-dir)/hooks/pre-push"
+# Private patterns (optional, recommended): one extended regular expression per line, '#' comments, in
+#     "$(git rev-parse --git-common-dir)/info/internal-patterns"
+# (.git/info is local and never pushed; tools/seo_check.py reads the same file). Keep internal names ONLY there.
+# Allowed author/committer e-mail (default: GitHub noreply addresses):
+#     git config hooks.allowedEmailRegex '@users\.noreply\.github\.com$'
+# Emergency bypass (owner only, after reading the report): git push --no-verify
+#
+# For every commit being pushed that is not already on a remote-tracking branch, it blocks:
+#   1. an author or committer e-mail that does not match hooks.allowedEmailRegex;
+#   2. added files that must never be public (bytecode, caches, keys, env files, CRM-style exports);
+#   3. added lines or commit messages matching the generic rules below or the private pattern file.
+set -euo pipefail
+
+z40=0000000000000000000000000000000000000000
+common=$(git rev-parse --git-common-dir)
+private="$common/info/internal-patterns"
+email_ok=$(git config --get hooks.allowedEmailRegex || echo '@users\.noreply\.github\.com$')
+
+generic='AKIA[0-9A-Z]{16}|ASIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9]{30,}'
+generic+='|arn:aws:[a-z0-9-]+:[a-z0-9-]*:[0-9]{12}:|[A-Za-z0-9._%+-]+@(gmail|googlemail|outlook|hotmail|yahoo|icloud)\.com'
+generic+='|([a-z0-9-]+\.)*(staging|stage|preprod|uat|dev|internal)\.[a-z0-9-]+\.[a-z]{2,}'
+generic+='|amazonaws\.com|cloudfront\.net|\bi-[0-9a-f]{8,}\b'
+bad_path='(^|/)__pycache__/|\.py[cod]$|(^|/)\.env|\.pem$|\.key$|\.p12$|\.csv$|\.jsonl$|(^|/)(handoff|hand-off)[^/]*$'
+
+patterns=$(mktemp); trap 'rm -f "$patterns"' EXIT
+echo "$generic" > "$patterns"
+# the private file is shared with tools/seo_check.py (Python regex): drop its "tech:" label and inline (?i) flags,
+# which grep -E does not understand (matching here is case-insensitive anyway)
+if [ -f "$private" ]; then grep -v -E '^\s*(#|$)' "$private" | sed -E 's/^tech://; s/\(\?i\)//g' >> "$patterns" || true
+else echo "pre-push: note: no private pattern file at $private (generic rules only)" >&2; fi
+
+fail=0
+report() { echo "pre-push: BLOCKED: $*" >&2; fail=1; }
+
+while read -r local_ref local_sha remote_ref remote_sha; do
+  [ "$local_sha" = "$z40" ] && continue                      # branch deletion
+  if [ "$remote_sha" = "$z40" ]; then range=("$local_sha" --not --remotes)
+  else range=("$remote_sha..$local_sha"); fi
+  for c in $(git rev-list "${range[@]}"); do
+    short=$(git rev-parse --short "$c")
+    for e in "$(git log -1 --format=%ae "$c")" "$(git log -1 --format=%ce "$c")"; do
+      echo "$e" | grep -Eq "$email_ok" || report "$short ($remote_ref): e-mail '$e' is not allowed in a public repo"
+    done
+    git diff-tree --no-commit-id --name-only --diff-filter=AMR -r "$c" | grep -E "$bad_path" | while read -r p; do
+      echo "pre-push: BLOCKED: $short: file must not be public: $p" >&2; echo x; done | grep -q x && fail=1
+    hits=$(git log -1 --format=%B "$c" | grep -n -i -E -f "$patterns" || true)
+    [ -n "$hits" ] && report "$short: commit message matches an internal pattern:"$'\n'"$hits"
+    hits=$(git show --format= --no-color --unified=0 "$c" | grep -E '^\+[^+]' | grep -i -E -f "$patterns" | head -20 || true)
+    [ -n "$hits" ] && report "$short: added lines match an internal pattern:"$'\n'"$hits"
+  done
+done
+
+if [ "$fail" -ne 0 ]; then
+  echo "pre-push: push refused. Fix the commits (or squash-merge onto main), then push again." >&2
+  exit 1
+fi
+exit 0

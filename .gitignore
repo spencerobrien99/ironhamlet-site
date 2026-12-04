@@ -2,3 +2,9 @@ _site/
 .DS_Store
 *.log
 .env*
+
+# Python bytecode and caches (never commit)
+__pycache__/
+*.py[cod]
+# local-only notes and hooks
+.private/

@@ -1,0 +1,81 @@
+<!--meta
+title: Industrial cybersecurity workforce development
+description: Building OT security capability across IT, OT and engineering roles: role-based practice, public frameworks, and where simulation fits beside courses.
+primary: industrial cybersecurity workforce development
+secondary: OT security skills, ICS security training, role-based training, NICE Framework, ISA/IEC 62443, NIST SP 800-82
+published: 2026-11-27
+read_minutes: 6
+-->
+<p>Industrial cybersecurity workforce development is the work of giving an organisation the people, skills and habits it needs to protect operational technology. It is rarely a matter of hiring a few specialists. The capability is spread across security analysts who may never have seen a control room, engineers who understand the process but not the threat, and operators who will often be the first to notice something wrong. This article looks at how to build that capability across roles, which public frameworks help, and where hands-on simulation fits beside courses and qualifications.</p>
+
+<h2>Three communities, one problem</h2>
+<p>Most industrial organisations draw on three groups for OT security, each with a different starting point.</p>
+<table>
+<thead>
+<tr><th>Group</th><th>Usually strong in</th><th>Usually needs</th></tr>
+</thead>
+<tbody>
+<tr><td>IT and security operations</td><td>Threat behaviour, telemetry, investigation, incident handling</td><td>What normal looks like on an industrial network; process consequences; why availability and safety change response decisions</td></tr>
+<tr><td>OT and control engineering</td><td>Control systems, process behaviour, configuration, plant constraints</td><td>Adversary techniques; how attacks appear in the process and the network; evidence handling</td></tr>
+<tr><td>Operations</td><td>Running the plant; recognising abnormal behaviour; safe-state procedures</td><td>Recognising that an abnormal condition might be deliberate; when and how to escalate to security</td></tr>
+</tbody>
+</table>
+<p>Workforce development fails when it treats these groups separately. A SOC analyst who passes an OT course but has never talked to a shift supervisor will still struggle in a real incident, as will an engineer who has studied attack techniques but never searched network telemetry. The capability that matters most sits at the boundary between roles.</p>
+
+<h2>Public frameworks for industrial cybersecurity workforce development</h2>
+<p>Several public frameworks help structure the effort. They are references to draw on, not checklists that make an organisation competent by themselves.</p>
+<h3>NIST SP 800-82</h3>
+<p>NIST Special Publication 800-82, now titled <em>Guide to Operational Technology (OT) Security</em> in its third revision, describes OT systems, their threats and vulnerabilities, and recommended security measures. It is a good shared reading list for mixed IT and OT groups, because it explains the characteristics that make OT different, such as availability requirements and safety, in terms both communities can follow.</p>
+<h3>ISA/IEC 62443</h3>
+<p>The ISA/IEC 62443 series addresses security for industrial automation and control systems. It covers the responsibilities of asset owners, system integrators and product suppliers, and introduces concepts such as zones and conduits and security levels. For workforce planning, its value is in making clear that different roles carry different security responsibilities across the lifecycle of a system.</p>
+<h3>The NICE Framework</h3>
+<p>The Workforce Framework for Cybersecurity (the NICE Framework), published by NIST as SP 800-181 Revision 1, provides a common language of work roles, tasks, knowledge and skills. Organisations can use it to describe the OT security work they need done, and to identify gaps, by mapping their own roles to its task and knowledge statements.</p>
+<p>IronHamlet does not claim alignment with, or conformance to, any of these frameworks. They are useful because they help an organisation decide what capability it needs. Practice then has to build it.</p>
+
+<h2>Role-based practice</h2>
+<p>Knowledge can be taught in a classroom. Judgement under pressure, collaboration across disciplines and familiarity with real telemetry come from practice. Effective practice is role-based: each person trains in the seat they would occupy in an incident, with the information that seat would have.</p>
+<ul>
+<li><strong>SOC analysts moving into OT</strong> need to search industrial protocol traffic, learn what normal polling and writes look like, and connect network events to process behaviour.</li>
+<li><strong>Control and OT engineers</strong> need to see how an attack shows up in the alarms and trends they already know, and practise working with security rather than around it.</li>
+<li><strong>Shift supervisors and operators</strong> need to practise keeping the process safe while an investigation is under way, and recognising when an abnormal condition warrants a call to security.</li>
+<li><strong>Incident responders and consultants</strong> need breadth: exposure to several sectors so that their first refinery or water works incident is not their first look at one.</li>
+</ul>
+<p>Practising in separate seats that must communicate is how teams learn the hand-offs described in <a href="/knowledge/ot-incident-response-training/">OT incident response training</a>.</p>
+
+<h2>Where simulation fits</h2>
+<p>A sensible development programme uses several methods, each for what it does well.</p>
+<dl>
+<dt>Courses and qualifications</dt>
+<dd>Structured knowledge: architectures, protocols, standards and attack techniques. They give people a shared vocabulary and a foundation.</dd>
+<dt>Frameworks and internal standards</dt>
+<dd>A description of the roles and capability the organisation needs, and a way to track gaps.</dd>
+<dt>Tabletop exercises</dt>
+<dd>Testing authority, communication and decision-making with leadership, at low cost.</dd>
+<dt>Hands-on simulation</dt>
+<dd>Practising detection, investigation and response on a running plant with real telemetry, repeatedly and without risk to operations.</dd>
+<dt>On-site experience</dt>
+<dd>Learning the specific plant, its people and its history. Nothing replaces it, but it cannot safely include an adversary.</dd>
+</dl>
+<p>Simulation fills the gap between knowing and doing. It lets an analyst see a process respond to an attack, lets an engineer search telemetry, and lets a team rehearse together without touching a production system. To be useful for development rather than a one-off event, it should vary between runs (see <a href="/knowledge/operational-entropy/">operational entropy</a>), include ordinary activity (see <a href="/knowledge/advanced-user-emulation/">advanced user emulation</a>) and produce reviews that people can learn from.</p>
+
+<h2>Measuring progress</h2>
+<p>Avoid measuring workforce development only by hours trained or courses completed. More useful indicators include:</p>
+<ul>
+<li>the interval between first evidence and detection across repeated exercises;</li>
+<li>how quickly operations and security reach a shared understanding of an event;</li>
+<li>whether containment decisions consider their effect on the process;</li>
+<li>the range of sectors and scenarios each person has practised;</li>
+<li>the quality of written findings after an exercise.</li>
+</ul>
+<p>These measures depend on exercises that record what happened rather than what was scripted, as discussed in <a href="/knowledge/cyber-physical-causality/">cyber-physical causality</a>.</p>
+
+<h2>How IronHamlet supports role-based practice</h2>
+<p>IronHamlet runs complete simulated industrial facilities in a desktop browser, across <a href="/environments/">ten production facilities in ten sectors</a>. Participants take the seat of a shift supervisor in the control room or a security operations lead, and what they can see and do follows the role. Each facility offers seats for a team or for one person working alone. Completed exercises are assessed and saved with an after-action review for the participant.</p>
+<p>Organisations license the platform for security operations, OT engineering and incident response teams, with a private, isolated environment for their exercises and data. Individuals can train on their own with <a href="/individual/">individual access</a> (pricing on request), with purchasing opening at the January 2027 launch.</p>
+
+<figure>
+<img src="/assets/img/product/facility-selection.png" width="1336" height="620" loading="lazy" alt="Choosing a facility in IronHamlet: cards for a petroleum refinery, water treatment works, power station, electrical substation, chemical plant, automotive line, semiconductor fab and biologics suite.">
+<figcaption><strong>In development.</strong> Facility selection in the next-generation workspace.</figcaption>
+</figure>
+
+<p>To plan role-based practice for your security, engineering and operations staff, <a href="/enterprise/">read about enterprise licensing</a> or <a href="/contact/">talk to us</a>.</p>

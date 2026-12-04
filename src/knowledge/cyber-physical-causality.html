@@ -1,0 +1,76 @@
+<!--meta
+title: Cyber-physical causality: from packet to process
+description: How to trace a network action to a physical consequence, why provenance and evidence chains matter, and how auditable records improve after-action review.
+primary: cyber-physical causality
+secondary: evidence chain, provenance, after-action review, OT forensics, industrial incident investigation
+published: 2026-11-27
+read_minutes: 6
+-->
+<p>Cyber-physical causality is the chain that links an action in the digital world to an effect in the physical one: a write command crosses the network, a controller changes an output, a valve moves, and a temperature starts to climb. In IT security, an investigation usually ends at the compromised host or the stolen data. In industrial security, it has to continue into the process, because the consequence that matters is physical. This article explains how that chain is traced, what makes evidence trustworthy, and why the same discipline is essential for training and after-action review.</p>
+
+<h2>Why cyber-physical causality is hard to follow</h2>
+<p>Several features of industrial systems break the obvious link between cause and effect.</p>
+<ul>
+<li><strong>Delay.</strong> Physical processes have inertia. A change to a heater output may take minutes to show as a temperature alarm, by which time the network event that caused it has scrolled out of view.</li>
+<li><strong>Indirection.</strong> An adversary rarely touches the final element directly. They may change a set point, a tuning parameter or a limit, and the control loop does the rest.</li>
+<li><strong>Masking.</strong> Stuxnet, discovered in 2010, is widely documented as having manipulated centrifuge controllers while presenting operators with values that looked normal. When the displayed state can be manipulated, operators cannot rely on the screen alone.</li>
+<li><strong>Legitimate lookalikes.</strong> Engineers write to controllers as part of normal work. A malicious write and a maintenance change can use the same protocol function from the same workstation.</li>
+<li><strong>Independent layers.</strong> Safety systems may trip the process for reasons that have nothing to do with the attack, or precisely because of it. Distinguishing the two needs evidence from both.</li>
+</ul>
+
+<h2>The elements of a causal chain</h2>
+<p>A useful way to structure an investigation is as a chain of links, each of which should be supported by its own evidence.</p>
+<ol>
+<li><strong>Access.</strong> How the actor reached a position to act: a remote session, a compromised engineering workstation, a misused account.</li>
+<li><strong>Action on the network.</strong> The specific traffic: which source, which destination, which protocol operation, at what time.</li>
+<li><strong>Change in the controller.</strong> What the controller did as a result: a new set point, a forced output, a changed mode.</li>
+<li><strong>Effect on the process.</strong> How the physical variables responded, and over what period.</li>
+<li><strong>Response of the plant.</strong> Alarms raised, safety functions triggered, production affected.</li>
+<li><strong>Human decisions.</strong> What operators, engineers and analysts saw, what they concluded and what they did.</li>
+</ol>
+<p>Each link is a claim. A good investigation states the claim, points to the evidence for it, and says how confident it is. Gaps are recorded as gaps, not filled with assumptions.</p>
+
+<h2>Provenance: knowing where evidence came from</h2>
+<p>Provenance is the record of where a piece of evidence originated and how it reached you. For every event on a timeline, a defender should be able to answer three questions: when did it happen, what source reported it, and what supports it?</p>
+<p>The source matters because sources differ in reliability. An operator display reports what the control system believes. A network capture reports what crossed the wire at the point of capture. A shift log reports what a person chose to write down. When they disagree, the disagreement is itself evidence, as the Stuxnet case illustrates.</p>
+<p>Time matters because correlation depends on it. Clocks in industrial environments are often not synchronised, so an investigation needs to know which clock each timestamp came from before it lines events up.</p>
+
+<h2>Evidence chains in a real investigation</h2>
+<p>Consider a simplified example in a fictional water treatment works. A chemical dosing rate rises above its normal band. An alarm follows several minutes later. The investigation works backwards:</p>
+<ul>
+<li>The process historian shows the dosing set point changed before the flow rose.</li>
+<li>The controller's state confirms the set point change was accepted.</li>
+<li>Network telemetry shows a protocol write to that controller, at a time consistent with the change, from an engineering workstation.</li>
+<li>The shift record shows no engineer was scheduled to work on dosing that afternoon.</li>
+</ul>
+<p>No single item proves an attack. Together, with sources and times aligned, they form a chain strong enough to justify containment and to explain the decision later. This is the reasoning that <a href="/knowledge/ot-incident-response-training/">OT incident response training</a> needs to exercise.</p>
+
+<h2>Why auditability matters for training</h2>
+<p>Exercises have the same evidential problem as incidents, with an extra one: the scenario designer knows the answer. If the after-action review is built from the designer's script rather than from what happened in the run, it tells participants what should have happened, not what did. Several failures follow from that.</p>
+<ul>
+<li><strong>Disputed results.</strong> A participant who believes they detected the adversary earlier than the review says has no way to check.</li>
+<li><strong>Lost learning.</strong> The most useful moments in a review are often the near misses: the alert that was seen and dismissed, the trend nobody connected to the network. A scripted review cannot show those.</li>
+<li><strong>Weak evidence for others.</strong> Managers, clients and auditors increasingly want evidence that training happened and what it showed. A score without a record is hard to defend.</li>
+</ul>
+<p>An auditable exercise records events with their time, source and evidence as they occur, keeps that record with the exercise, and builds the review from it. Where the exercise contains random variation, the variation should also be verifiable, which we explain in <a href="/knowledge/operational-entropy/">operational entropy</a>.</p>
+
+<h2>Running a causal after-action review</h2>
+<p>A review structured around causality is more useful than one structured around a score. A practical sequence:</p>
+<ol>
+<li><strong>Reconstruct the adversary's path</strong> from the record: what was done, in order, with evidence.</li>
+<li><strong>Overlay the process</strong>: when each action began to affect physical variables, and when that became visible on an operator display.</li>
+<li><strong>Overlay the team</strong>: when each person first had evidence available, when they noticed it, and what they decided.</li>
+<li><strong>Measure the gaps</strong>: between the first evidence and first detection, between detection and a safe decision, between engineering and security understanding the same event.</li>
+<li><strong>Agree actions</strong> that are about the gaps, not about the scenario's specific answer.</li>
+</ol>
+
+<h2>How IronHamlet records causality</h2>
+<p>Auditable cyber-physical causality is one of the five capabilities described on our <a href="/technology/">technology page</a>, and it is available in the current release. Every event is recorded with its time, source and supporting evidence, from a packet on the network to a change in the process. When the exercise ends, the assessment links the adversary's actions, their effect on the plant and the decisions of each person into one account that can be reviewed, shared and defended.</p>
+<p>Assessments are saved when the exercise ends, including when time runs out, and the platform never invents a result after the fact. The event timeline with provenance and the after-action review are listed as available on the <a href="/platform/">platform page</a>.</p>
+
+<figure>
+<img src="/assets/img/product/exercise-client.png" width="1600" height="830" loading="lazy" alt="An IronHamlet exercise at an automotive assembly line: a 3D view of the plant, live control-system values and controller state, the event timeline with a recorded shift handover, and a detail and provenance panel.">
+<figcaption><strong>Available.</strong> The current exercise client, with the event timeline and its detail and provenance panel beside the plant.</figcaption>
+</figure>
+
+<p>To see how an exercise record links network activity to the process, <a href="/contact/">arrange a demonstration</a> on a recorded run, or read about <a href="/enterprise/">enterprise and consultancy licensing</a>.</p>

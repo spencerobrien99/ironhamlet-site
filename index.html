@@ -3,142 +3,194 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>IronHamlet | Industrial Cybersecurity Exercises on a Live Plant</title>
-  <meta name="description" content="IronHamlet is an instructor-led industrial cybersecurity exercise. Teams defend a PLC-controlled water-treatment process against live attacks, investigate captured evidence, and review an after-action report.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io mailto:; base-uri 'self'; object-src 'none'; media-src 'self'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Industrial cyber simulation and readiness platform | IronHamlet</title>
+  <meta name="description" content="IronHamlet is an industrial cyber simulation, experimentation and readiness platform: living simulated plants, SOC investigation and evidence.">
   <link rel="canonical" href="https://ironhamlet.com/">
-  <meta name="theme-color" content="#0c141d">
+  <meta name="theme-color" content="#07090d">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="IronHamlet">
-  <meta property="og:title" content="IronHamlet | Industrial Cybersecurity Exercises on a Live Plant">
-  <meta property="og:description" content="Train your team to respond to an attack on a running industrial process, then investigate the evidence and review what happened.">
+  <meta property="og:title" content="Industrial cyber simulation and readiness platform | IronHamlet">
+  <meta property="og:description" content="IronHamlet is an industrial cyber simulation, experimentation and readiness platform: living simulated plants, SOC investigation and evidence.">
   <meta property="og:url" content="https://ironhamlet.com/">
   <meta property="og:image" content="https://ironhamlet.com/assets/img/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="IronHamlet: industrial cybersecurity exercises on a live plant">
+  <meta property="og:image:alt" content="IronHamlet: industrial cybersecurity simulation">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="IronHamlet | Industrial Cybersecurity Exercises on a Live Plant">
-  <meta name="twitter:description" content="Train your team to respond to an attack on a running industrial process, then investigate the evidence and review what happened.">
-  <meta name="twitter:image" content="https://ironhamlet.com/assets/img/og-image.png">
-  <link rel="icon" href="./assets/img/mark.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="./assets/img/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./assets/css/site.css">
+  <link rel="icon" href="/assets/img/mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script src="/assets/js/site.js" defer></script>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "IronHamlet",
-    "url": "https://ironhamlet.com/",
-    "logo": "https://ironhamlet.com/assets/img/apple-touch-icon.png",
-    "description": "Instructor-led industrial cybersecurity exercises on a live, PLC-controlled process."
-  }
+  {"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://ironhamlet.com/#organization", "name": "IronHamlet", "url": "https://ironhamlet.com/", "logo": "https://ironhamlet.com/assets/img/apple-touch-icon.png", "description": "Proprietary industrial cybersecurity simulation platform: living, fully simulated industrial facilities for training security, OT engineering and incident response teams."}, {"@type": "WebSite", "@id": "https://ironhamlet.com/#website", "url": "https://ironhamlet.com/", "name": "IronHamlet", "publisher": {"@id": "https://ironhamlet.com/#organization"}}, {"@type": "SoftwareApplication", "@id": "https://ironhamlet.com/#software", "name": "IronHamlet", "applicationCategory": "SecurityApplication", "operatingSystem": "Web browser (current desktop browser)", "url": "https://ironhamlet.com/platform/", "publisher": {"@id": "https://ironhamlet.com/#organization"}, "description": "Industrial cyber simulation, experimentation and readiness platform: complete simulated industrial facilities with a running process, simulated personnel and industrial network telemetry, for detecting, investigating and recovering from cyber attacks. Licensed to organisations.", "featureList": ["Simulated industrial facilities across ten sectors", "Attack scenarios with physical consequences and recovery", "SOC investigation workspace with network detections", "Network topology view", "Unscored on-demand practice sessions", "Team roles: SOC lead, control room, plant management, instructor, observer", "After-action evidence and reports", "Multi-tenant organisations", "Automatic environment teardown"]}]}
   </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-
   <header class="site-header">
     <div class="container">
-      <a class="brand" href="./" aria-label="IronHamlet home">
-        <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="10" fill="#16222e"/><path d="M14 14h11v14h14V14h11v36H39V36H25v14H14z" fill="#2b7bcc"/><path d="M25 28h14v8H25z" fill="#5ea6ee"/></svg>
-        <span class="brand-name">IRONHAMLET</span>
-      </a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <a class="brand" href="/" aria-label="IronHamlet home"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ihg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffbd4a"/><stop offset="1" stop-color="#ff7a3d"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="#151c27"/><path d="M15 15h10v14h14V15h10v34H39V36H25v13H15z" fill="url(#ihg)"/><path d="M25 29h14v7H25z" fill="#1a1206" opacity=".55"/></svg><span class="brand-name">IRONHAMLET</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span>Menu</button>
       <nav id="site-nav" class="nav" aria-label="Primary">
-        <a href="./platform/">Platform</a>
-        <a href="#how-it-works">How It Works</a>
-        <a href="#packages">Packages</a>
-        <a href="./pilot/">Pilot Program</a>
-        <a class="btn btn-primary" href="./contact/">Request a Quote</a>
+        <a href="/platform/">Platform</a>
+        <div class="nav-group">
+          <button class="nav-sub-toggle" type="button" aria-expanded="false" aria-controls="nav-solutions">Solutions <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul id="nav-solutions" class="nav-sub"><li><a href="/solutions/industrial-organisations/">Industrial organisations<small>SOC, control room and plant teams</small></a></li><li><a href="/solutions/cybersecurity-consultancies/">Cybersecurity consultancies<small>Client exercises and assessments</small></a></li><li><a href="/solutions/research-institutions/">Research institutions<small>Controlled, auditable experiments</small></a></li><li><a href="/solutions/training-providers/">Training providers<small>Instructor-supervised courses</small></a></li><li class="nav-sub-all"><a href="/solutions/">All solutions</a></li></ul>
+        </div>
+        <a href="/environments/">Environments</a>
+        <a href="/partners/">Partners</a>
+        <a href="/knowledge/">Resources</a>
+        <a class="nav-signin" href="/login/">Sign in</a>
+        <a class="btn btn-primary btn-sm" href="/contact/?interest=demo#lead-form">Request a demo</a>
       </nav>
     </div>
   </header>
-
   <main id="main">
-    <section class="hero dark">
+    <section class="hero">
       <div class="container hero-grid">
         <div>
-          <p class="eyebrow">Industrial cybersecurity exercises</p>
-          <h1>Train your team on a live industrial plant under attack.</h1>
-          <p class="lead">IronHamlet puts your security and operations staff in front of a running, PLC-controlled water-treatment process. They watch it operate, respond as an attack unfolds against the controller, investigate the captured evidence, and review the outcome in a structured after-action report.</p>
-          <div class="btn-row">
-            <a class="btn btn-primary" href="./contact/">Request a Pilot</a>
-            <a class="btn btn-secondary" href="#packages">View Packages</a>
+          <p class="eyebrow">Industrial cyber simulation platform</p>
+          <h1>Industrial cyber readiness, <span class="grad">rehearsed on a living plant.</span></h1>
+          <p class="lead">IronHamlet is an industrial cyber simulation, experimentation and readiness platform. Security, operations and management teams face realistic attacks on fully simulated facilities, where every action has physical consequences, and leave with evidence of what happened and why.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="/contact/?interest=demo#lead-form">Request a demo <span class="arrow" aria-hidden="true">&rarr;</span></a>
+            <a class="btn btn-ghost" href="/contact/?interest=pilot#lead-form">Discuss a pilot</a>
           </div>
+          <ul class="hero-meta" aria-label="At a glance">
+            <li>Runs in a desktop browser</li>
+            <li>Ten industrial sectors</li>
+            <li>No real plant is ever connected</li>
+          </ul>
         </div>
-
-        <figure class="schematic mt-0 mb-0">
-          <svg viewBox="0 0 520 360" role="img" aria-labelledby="schem-title schem-desc">
-            <title id="schem-title">Exercise plant schematic</title>
-            <desc id="schem-desc">A two-tank water-treatment process controlled by a PLC. The operator display shows a false high level for Tank 0 while the field instrument reads normal, and network evidence is captured for investigation.</desc>
-            <defs>
-              <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f8fe0"/><stop offset="1" stop-color="#1f5f9f"/></linearGradient>
-            </defs>
-            <g font-family="IBM Plex Mono, monospace" font-size="10" fill="#9aabbb" letter-spacing=".08em">
-              <text x="64" y="28">PROCESS</text>
-              <text x="64" y="184">CONTROL</text>
-              <text x="64" y="256">EVIDENCE</text>
-            </g>
-            <!-- process -->
-            <line x1="16" y1="70" x2="64" y2="70" stroke="#3c5266" stroke-width="3"/>
-            <rect x="64" y="40" width="96" height="120" rx="6" fill="none" stroke="#5c7387" stroke-width="2"/>
-            <rect x="66" y="98" width="92" height="60" rx="4" fill="url(#water)"/>
-            <text x="112" y="58" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#e8edf2">TANK 0</text>
-            <path d="M160 140 H226" stroke="#3c5266" stroke-width="3"/>
-            <circle cx="193" cy="140" r="9" fill="#121d29" stroke="#5c7387" stroke-width="2"/>
-            <rect x="226" y="40" width="96" height="120" rx="6" fill="none" stroke="#5c7387" stroke-width="2"/>
-            <rect x="228" y="102" width="92" height="56" rx="4" fill="url(#water)"/>
-            <text x="274" y="58" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#e8edf2">TANK 1</text>
-            <path d="M322 140 H360" stroke="#3c5266" stroke-width="3"/>
-            <circle cx="341" cy="140" r="9" fill="#121d29" stroke="#d4543f" stroke-width="2"/>
-            <text x="341" y="178" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" fill="#d4543f">FORCED</text>
-            <!-- HMI -->
-            <rect x="380" y="36" width="124" height="128" rx="6" fill="#0c141d" stroke="#253545"/>
-            <text x="392" y="56" font-family="IBM Plex Mono, monospace" font-size="9" fill="#9aabbb" letter-spacing=".1em">OPERATOR HMI</text>
-            <text x="392" y="80" font-family="IBM Plex Mono, monospace" font-size="10" fill="#9aabbb">TK0 LEVEL</text>
-            <text x="392" y="102" font-family="IBM Plex Sans, sans-serif" font-size="22" font-weight="600" fill="#e2a72e">950</text>
-            <rect x="446" y="88" width="48" height="18" rx="9" fill="none" stroke="#e2a72e"/>
-            <text x="470" y="101" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" fill="#e2a72e">HIGH</text>
-            <text x="392" y="128" font-family="IBM Plex Mono, monospace" font-size="10" fill="#9aabbb">FIELD READ</text>
-            <text x="392" y="150" font-family="IBM Plex Sans, sans-serif" font-size="22" font-weight="600" fill="#2f9e6e">437</text>
-            <!-- control -->
-            <rect x="64" y="190" width="258" height="44" rx="6" fill="#121d29" stroke="#253545"/>
-            <text x="80" y="217" font-family="IBM Plex Mono, monospace" font-size="11" fill="#e8edf2">PLC  ·  interlock logic  ·  Modbus TCP</text>
-            <path d="M112 160 V174 M274 160 V174" stroke="#2b7bcc" stroke-width="1.5" stroke-dasharray="3 3"/>
-            <path d="M322 212 H442 V164" stroke="#2b7bcc" stroke-width="1.5" stroke-dasharray="3 3" fill="none"/>
-            <!-- evidence -->
-            <rect x="64" y="262" width="440" height="80" rx="6" fill="#121d29" stroke="#253545"/>
-            <g font-family="IBM Plex Mono, monospace" font-size="10">
-              <text x="80" y="286" fill="#9aabbb">time       source       function      register  result</text>
-              <text x="80" y="306" fill="#e8edf2">+00:00.0   controller   write single  5         routine</text>
-              <text x="80" y="326" fill="#d4543f">+00:01.9   unexpected   write single  5         ATTACK</text>
-            </g>
-            <path d="M193 234 V246" stroke="#2b7bcc" stroke-width="1.5" stroke-dasharray="3 3"/>
-          </svg>
-          <figcaption>Illustration: the plant, its controller, and the evidence your team investigates.</figcaption>
+        <figure>
+          <div class="illus"><img src="/assets/img/illustrations/hero-operations.svg" width="800" height="600" fetchpriority="high" alt="Illustration of an operations view: a simulated process unit with a high tank level, network detections including an unexpected controller write, and a process trend that deviates after an attack and returns to set point after recovery."></div>
+          <figcaption><span class="tag tag-illus">Illustrative</span> A drawing of the ideas, not a product screenshot.</figcaption>
         </figure>
       </div>
     </section>
 
-    <section class="alt video-section" aria-labelledby="video-heading">
+    <section class="tight">
+      <div class="container">
+        <div class="stats reveal">
+          <div class="stat"><b>10</b><span>simulated facilities across ten industrial sectors</span></div>
+          <div class="stat"><b>5</b><span>roles: SOC lead, control room, plant management, instructor, observer</span></div>
+          <div class="stat"><b>10 min&ndash;2 h</b><span>unscored FREESTYLE sessions, on demand</span></div>
+          <div class="stat"><b>0</b><span>software to install: it runs in the browser</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tight">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow">Watch the overview</p>
-          <h2 id="video-heading">See IRONHAMLET in Action</h2>
-          <p class="lead">A 30-second look at how IronHamlet puts your team in front of a running industrial process under attack.</p>
+          <p class="eyebrow">Who it is for</p>
+          <h2>One platform, four ways to build readiness.</h2>
         </div>
-        <figure class="video-frame">
-          <video controls playsinline preload="metadata" width="1920" height="1080" poster="./assets/img/commercial-poster.svg" aria-labelledby="video-heading" aria-describedby="video-desc">
-            <source src="./assets/video/ironhamlet-commercial.mp4" type="video/mp4">
-            <p>Your browser cannot play this video. <a href="./assets/video/ironhamlet-commercial.mp4">Download the IronHamlet overview (MP4, 25 MB)</a>.</p>
-          </video>
-          <figcaption id="video-desc">IronHamlet overview, 30 seconds, with sound. Playback starts only when you press play.</figcaption>
-        </figure>
-        <div class="btn-row">
-          <a class="btn btn-primary" href="./contact/">Request a Quote</a>
+        <nav class="audiences reveal" aria-label="Solutions by audience">
+          <a href="/solutions/industrial-organisations/"><b>Industrial organisations</b><span>Exercise the SOC, the control room and plant management together.</span><span class="more">Industrial organisations <span aria-hidden="true">&rarr;</span></span></a>
+          <a href="/solutions/cybersecurity-consultancies/"><b>Cybersecurity consultancies</b><span>Deliver OT exercises and workshops to your clients.</span><span class="more">Consultancies <span aria-hidden="true">&rarr;</span></span></a>
+          <a href="/solutions/research-institutions/"><b>Research institutions</b><span>Study attacks, detections and human response under control.</span><span class="more">Research <span aria-hidden="true">&rarr;</span></span></a>
+          <a href="/solutions/training-providers/"><b>Training providers</b><span>Run instructor-supervised courses on living plants.</span><span class="more">Training providers <span aria-hidden="true">&rarr;</span></span></a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Capabilities</p>
+          <h2>Everything an industrial incident involves, in one exercise.</h2>
+          <p class="lead">A plant that keeps running, a network that records what crosses it, people on shift, and a review that shows what really happened. Each capability is marked with its status. <a href="/platform/">See every capability and what is planned</a>.</p>
+        </div>
+
+        <div class="capability first">
+          <div>
+            <div class="cap-label"><span class="num">01</span><span class="tag tag-live">Implemented</span></div>
+            <h3>Industrial environments</h3>
+            <p>Complete simulated sites with a process under control, safety systems, an industrial network and a workforce on shift. Controllers hold set points, alarms act and production continues while you investigate.</p>
+            <ul class="checks">
+              <li>Refining, water treatment, power generation and a substation</li>
+              <li>Chemicals, pharmaceuticals, food and beverage</li>
+              <li>Automotive, semiconductor fabrication and a data centre</li>
+            </ul>
+            <p class="u-mt-22"><a href="/environments/">Explore the environments <span aria-hidden="true">&rarr;</span></a></p>
+          </div>
+          <figure class="reveal">
+            <div class="frame"><div class="frame-bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="/assets/img/product/facility-selection.png" width="1336" height="620" loading="lazy" alt="Choosing a facility in IronHamlet: cards for a petroleum refinery, water treatment works, power station, electrical substation, chemical plant, automotive line, semiconductor fab and biologics suite."></div>
+            <figcaption><span class="tag tag-dev">In development</span> Facility selection in the next-generation workspace, shown with development data.</figcaption>
+          </figure>
+        </div>
+
+        <div class="capability flip">
+          <div>
+            <div class="cap-label"><span class="num">02</span><span class="tag tag-live">Implemented</span></div>
+            <h3>FREESTYLE practice sessions</h3>
+            <p>Unscored, on-demand sessions from ten minutes to two hours. Pick a facility, explore how the plant and its network behave, and practise without an assessment hanging over you.</p>
+            <ul class="checks">
+              <li>Sessions from 10 minutes to 2 hours</li>
+              <li>No score and no assessment</li>
+              <li>The environment is torn down automatically when the session ends</li>
+            </ul>
+          </div>
+          <figure class="reveal">
+            <div class="illus"><img src="/assets/img/illustrations/freestyle.svg" width="800" height="520" loading="lazy" alt="Illustration of a FREESTYLE session set-up: an unscored session, a choice of facility and a duration slider from 10 minutes to 2 hours."></div>
+            <figcaption><span class="tag tag-illus">Illustrative</span> Not a product screenshot.</figcaption>
+          </figure>
+        </div>
+
+        <div class="capability">
+          <div>
+            <div class="cap-label"><span class="num">03</span><span class="tag tag-live">Implemented</span></div>
+            <h3>Security investigation in WATCHTOWER</h3>
+            <p>WATCHTOWER is the analyst workspace for the SOC seat. Search the traffic captured on the exercise network, work through network detections raised during the exercise, and follow the timeline from first signal to confirmed intrusion.</p>
+            <ul class="checks">
+              <li>Searchable network telemetry captured during the exercise</li>
+              <li>Network intrusion detection alerts raised in the exercise</li>
+              <li>NETMAP: the network topology, as observed</li>
+            </ul>
+          </div>
+          <figure class="reveal">
+            <div class="illus"><img src="/assets/img/illustrations/investigation.svg" width="800" height="520" loading="lazy" alt="Illustration of an investigation: a search for industrial write commands, a histogram with a burst of activity highlighted, and a list of events from an unknown host to a controller."></div>
+            <figcaption><span class="tag tag-illus">Illustrative</span> Not a product screenshot.</figcaption>
+          </figure>
+        </div>
+
+        <div class="capability flip">
+          <div>
+            <div class="cap-label"><span class="num">04</span><span class="tag tag-live">Implemented</span><span class="tag tag-plan">Custom content planned</span></div>
+            <h3>Detection engineering</h3>
+            <p>See how network detections behave against realistic attacks and ordinary plant noise. Every alert sits beside the traffic that produced it and the process behaviour that followed, so teams can judge what a detection is worth.</p>
+            <ul class="checks">
+              <li>Native network detections fire during exercises</li>
+              <li>Alerts, traffic and process events on one timeline</li>
+            </ul>
+            <ul class="checks plan u-mt-14">
+              <li>Bringing your own detection content is planned</li>
+            </ul>
+          </div>
+          <figure class="reveal">
+            <div class="illus"><img src="/assets/img/illustrations/detection.svg" width="800" height="520" loading="lazy" alt="Illustration of one timeline with three lanes: network traffic with a burst of writes, detections for an address sweep and a controller write, and a process trend that deviates at the same moment."></div>
+            <figcaption><span class="tag tag-illus">Illustrative</span> Not a product screenshot.</figcaption>
+          </figure>
+        </div>
+
+        <div class="capability">
+          <div>
+            <div class="cap-label"><span class="num">05</span><span class="tag tag-live">Implemented</span></div>
+            <h3>Operational recovery</h3>
+            <p>Attacks have physical consequences, and the exercise is not over when the intruder is found. The SOC, the control room and plant management work the problem together until the plant is stable, then review the evidence.</p>
+            <ul class="checks">
+              <li>Attack scenarios with physical consequences and recovery</li>
+              <li>Separate seats for SOC lead, control room and plant management</li>
+              <li>After-action evidence and reports for every assessed exercise</li>
+            </ul>
+          </div>
+          <figure class="reveal">
+            <div class="illus"><img src="/assets/img/illustrations/recovery.svg" width="800" height="520" loading="lazy" alt="Illustration of a response across three seats: the SOC lead triages and contains, the control room takes manual control and restores the unit, plant management decides on production, followed by an after-action evidence list."></div>
+            <figcaption><span class="tag tag-illus">Illustrative</span> Not a product screenshot.</figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -146,199 +198,133 @@
     <section>
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow">Why it matters</p>
-          <h2>Industrial incidents are operational problems first.</h2>
-          <p class="lead">When an industrial controller is attacked, the questions that matter are about the process: is the plant safe, can the operator display be trusted, and what should the team do without making things worse. Those judgements take practice, and most security training never puts a running process in front of the people who will have to make them.</p>
-        </div>
-        <div class="grid-3">
-          <div class="card">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></div>
-            <h3>A process that keeps running</h3>
-            <p>Tank levels rise and fall, valves cycle, and safety interlocks act under real control logic. The incident happens while the plant operates, just as it would on shift.</p>
-          </div>
-          <div class="card">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div>
-            <h3>Screens that can mislead</h3>
-            <p>Some attacks change the process. Others change only what the operator sees. Teams learn to cross-check the field before they act on a reading.</p>
-          </div>
-          <div class="card">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg></div>
-            <h3>Evidence you can query</h3>
-            <p>Industrial network traffic is captured during each run and made searchable. Commands sent from the attacker workspace appear alongside the controller's own traffic, attributed to their source.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="alt">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">Exercise scenarios</p>
-          <h2>Two distinct lessons in industrial incident response.</h2>
-          <p class="lead">Each scenario is launched by the instructor against the running plant, then reset to a verified known-good state before the next one begins.</p>
-        </div>
-        <div class="grid-2">
-          <article class="card scenario">
-            <span class="tag tag-alarm">Unauthorized command</span>
-            <h3>The valve that should not open</h3>
-            <p>An attacker forces a tank's discharge valve open while the tank sits in its safe operating band. The team watches the controller's interlock respond, determines whether the process was harmed, and uses the captured control traffic to show that the interlock held.</p>
-            <p class="lesson"><strong>Lesson</strong>How a safety interlock behaves under attack, and how to prove whether a physical consequence occurred.</p>
-          </article>
-          <article class="card scenario view">
-            <span class="tag tag-signal">Manipulation of view</span>
-            <h3>False readings on the operator display</h3>
-            <p>An attacker holds a false near-overflow reading on the operator display while the real tank level is normal. The team must recognize the deception by cross-checking the field, and avoid a disruptive over-reaction to a plant that is running normally.</p>
-            <p class="lesson"><strong>Lesson</strong>Treat the HMI as one source of truth, not the only one. Verify before you act.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="how-it-works">
-      <div class="container">
-        <div class="section-head">
           <p class="eyebrow">How it works</p>
-          <h2>One exercise loop, run end to end.</h2>
+          <h2>From the first alarm to the after-action review.</h2>
         </div>
         <ol class="steps">
-          <li>
-            <h3>Access the environment</h3>
-            <p>Participants open the operator HMI, exercise console, and investigation tools in a web browser. The instructor facilitates the session.</p>
-          </li>
-          <li>
-            <h3>Observe the process</h3>
-            <p>The team learns what normal looks like: operating bands, valve cadence, and the controller's routine traffic.</p>
-          </li>
-          <li>
-            <h3>Work the scenario</h3>
-            <p>An attack is launched against the running plant. The team observes the symptoms and decides whether the process is actually at risk.</p>
-          </li>
-          <li>
-            <h3>Analyze the evidence</h3>
-            <p>Operational readings and captured industrial network traffic are examined together to reconstruct what happened and when.</p>
-          </li>
-          <li>
-            <h3>Review the results</h3>
-            <p>An after-action report summarizes the attack, the process impact, the evidence, and the scoring, and anchors the debrief.</p>
-          </li>
+          <li class="step reveal"><h3>Choose a facility</h3><p>Pick the site that matches what your team defends, and an assessed exercise or an unscored FREESTYLE session.</p></li>
+          <li class="step reveal"><h3>Take your seats</h3><p>SOC lead, control room and plant management play; an instructor runs the exercise and observers watch.</p></li>
+          <li class="step reveal"><h3>Respond on a living plant</h3><p>The process runs in real time. An adversary may act, and you are never told when. Investigate, contain and recover.</p></li>
+          <li class="step reveal"><h3>Review the evidence</h3><p>The after-action report connects network events, process behaviour and each decision. The environment is then torn down.</p></li>
         </ol>
       </div>
     </section>
 
-    <section class="dark">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">Platform</p>
-          <h2>Built from the components real plants use.</h2>
-          <p class="lead">IronHamlet combines a simulated industrial process, a programmable logic controller, an operator HMI, and a security telemetry pipeline into a single exercise environment.</p>
-        </div>
-        <div class="grid-4">
-          <div class="card"><h3>Simulated process</h3><p>A two-tank water-treatment plant with level instrumentation, valves, and interlocks.</p></div>
-          <div class="card"><h3>OpenPLC controller</h3><p>Compiled control logic running on an OpenPLC runtime, communicating over Modbus TCP.</p></div>
-          <div class="card"><h3>FUXA operator HMI</h3><p>A browser-based operator display with live levels, valve states, alarms, and a message feed.</p></div>
-          <div class="card"><h3>OpenSearch telemetry</h3><p>Industrial network traffic captured during each run and made searchable for investigation.</p></div>
-        </div>
-        <div class="btn-row">
-          <a class="btn btn-secondary" href="./platform/">See all platform capabilities</a>
-        </div>
-      </div>
-    </section>
-
-    <section id="packages">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">Training packages</p>
-          <h2>Three instructor-led exercise formats.</h2>
-          <p class="lead">Start with a one-day pilot, or run a multi-day exercise for a full team. Every format uses the same live, PLC-controlled plant, the same evidence investigation, and a written after-action report.</p>
-        </div>
-        <div class="grid-3">
-          <div class="card">
-            <h3>One-Day Guided Pilot</h3>
-            <p class="price"><strong>$2,500</strong></p>
-            <p>An instructor-led introductory industrial cybersecurity exercise for up to five participants, on a live ICS/OT simulation with guided investigation.</p>
-            <ul class="checks">
-              <li>Up to 5 participants</li>
-              <li>Live ICS/OT simulation and guided investigation</li>
-              <li>Exercise debrief and summary of findings</li>
-            </ul>
-            <div class="btn-row"><a class="btn btn-primary" href="./contact/">Request a Pilot</a> <a class="btn btn-secondary" href="./pilot/">Pilot details</a></div>
-          </div>
-          <div class="card">
-            <h3>Three-Day Cyber Exercise</h3>
-            <p class="price"><strong>$6,995</strong></p>
-            <p>A multi-day industrial cybersecurity investigation with role-based team participation and progressive operational events and attack scenarios.</p>
-            <ul class="checks">
-              <li>Role-based team participation</li>
-              <li>Progressive operational events and attack scenarios</li>
-              <li>Evidence collection, analysis, and structured debrief</li>
-            </ul>
-            <div class="btn-row"><a class="btn btn-primary" href="./contact/">Request a Quote</a></div>
-          </div>
-          <div class="card">
-            <h3>Five-Day Full Exercise</h3>
-            <p class="price"><strong>From $9,995</strong></p>
-            <p>A complete instructor-led ICS/OT exercise: operational monitoring, attack investigation, incident response, and guided recovery, with team coordination and after-action reporting.</p>
-            <ul class="checks">
-              <li>Up to 5 participants</li>
-              <li>Monitoring, investigation, incident response, guided recovery</li>
-              <li>Team coordination, evidence review, and after-action reporting</li>
-            </ul>
-            <div class="btn-row"><a class="btn btn-primary" href="./contact/">Request a Quote</a></div>
-          </div>
-        </div>
-
-        <table class="pricing-table">
-          <caption class="sr-only">IronHamlet exercise packages compared</caption>
-          <thead><tr><th scope="col">Package</th><th scope="col">Format</th><th scope="col">Participants</th><th scope="col">Live scenarios</th><th scope="col">Price</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">One-Day Guided Pilot</th><td>1 day, instructor-led</td><td>Up to 5</td><td>2 live</td><td>$2,500</td></tr>
-            <tr><th scope="row">Three-Day Cyber Exercise</th><td>3 days, instructor-led</td><td>Up to 5</td><td>Multiple, progressive</td><td>$6,995</td></tr>
-            <tr><th scope="row">Five-Day Full Exercise</th><td>5 days, instructor-led</td><td>Up to 5</td><td>5 across the week</td><td>From $9,995</td></tr>
-          </tbody>
-        </table>
-        <p class="note" style="margin:18px 0 0">All prices are in USD and are subject to final scope and scheduling. Larger five-day engagements may reach $12,500 depending on scope. Pricing, availability, and commercial terms are confirmed in writing before any engagement.</p>
-      </div>
-    </section>
-
-    <section class="cta-band">
-      <div class="container">
+    <section class="band">
+      <div class="container split">
         <div>
-          <h2>See IronHamlet run.</h2>
-          <p>Request a one-day pilot, or a quote for a multi-day exercise: the live plant, the scenarios, and the after-action report.</p>
+          <p class="eyebrow">Built for honest evidence</p>
+          <h2>Readiness you can show, not just claim.</h2>
+          <p class="lead">Training only works if the evidence is trustworthy. IronHamlet records what happened as it happened and keeps it with the exercise.</p>
         </div>
-        <a class="btn btn-primary" href="./contact/">Request a Quote</a>
+        <ul class="checks reveal">
+          <li><strong>Simulated, always.</strong> Every facility, company and person is fictional. No real plant is connected.</li>
+          <li><strong>Private by design.</strong> Each organisation runs in its own isolated environment, torn down automatically afterwards.</li>
+          <li><strong>Verifiable variation.</strong> Faults, noise and timing vary between runs; the variation is fixed at the start and revealed at the end.</li>
+          <li><strong>Help that never answers for you.</strong> COACH, the defensive assistant, is deterministic, off by default and never available in assessed exercises.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head center">
+          <p class="eyebrow">Get started</p>
+          <h2>Talk to us about your readiness programme.</h2>
+        </div>
+        <div class="convert">
+          <div class="card primary reveal">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M10 8.5v5l4-2.5z"/></svg></div>
+            <h3>Request a demo</h3>
+            <p>A video call in which we walk you through a recorded run of a real exercise and answer your questions.</p>
+            <div class="cta-row"><a class="btn btn-primary btn-sm" href="/contact/?interest=demo#lead-form">Request a demo <span class="arrow" aria-hidden="true">&rarr;</span></a></div>
+          </div>
+          <div class="card reveal">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21V9l6-4v4l6-4v4l6-4v16z"/><path d="M7 17h2M11 17h2M15 17h2"/></svg></div>
+            <h3>Discuss a pilot</h3>
+            <p>A guided pilot for your team on the facility closest to your operations. Pilots are scoped and arranged individually.</p>
+            <div class="cta-row"><a class="btn btn-ghost btn-sm" href="/contact/?interest=pilot#lead-form">Discuss a pilot</a></div>
+          </div>
+          <div class="card reveal">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M2.5 20c.8-3 3-4.5 5.5-4.5s4.7 1.5 5.5 4.5M13 15.6c.9-.1 2-.1 3 0 2.5.3 4.7 1.8 5.5 4.4"/></svg></div>
+            <h3>Partner with us</h3>
+            <p>For consultancies, training providers and research institutions that want to build industrial cyber readiness with us.</p>
+            <div class="cta-row"><a class="btn btn-ghost btn-sm" href="/contact/?interest=partner#lead-form">Partner with us</a></div>
+          </div>
+        </div>
+        <p class="fineprint u-mt-22">Not ready to talk yet? <a href="/contact/?interest=early-access#lead-form">Join the early-access list</a> and we will tell you when access opens.</p>
+      </div>
+    </section>
+
+    <section class="tight band">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Knowledge centre</p>
+          <h2>Industrial cybersecurity, explained.</h2>
+        </div>
+        <div class="grid g3">
+          <a class="card article-card reveal" href="/knowledge/industrial-cyber-range-architecture/"><h3>Industrial cyber range architecture</h3><p>What an industrial cyber range is made of, and the trade-offs in building one.</p></a>
+          <a class="card article-card reveal" href="/knowledge/ot-incident-response-training/"><h3>OT incident response training</h3><p>How to exercise industrial incident response, from tabletop to a running plant.</p></a>
+          <a class="card article-card reveal" href="/knowledge/cyber-range-licensing-for-consultancies/"><h3>Cyber range licensing for consultancies</h3><p>Delivering range exercises to your clients: models, isolation and evidence.</p></a>
+        </div>
+        <p class="u-mt-20"><a href="/knowledge/">All knowledge centre articles</a></p>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container">
-      <div>
-        <a class="brand" href="./" aria-label="IronHamlet home">
-          <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="10" fill="#16222e"/><path d="M14 14h11v14h14V14h11v36H39V36H25v14H14z" fill="#2b7bcc"/><path d="M25 28h14v8H25z" fill="#5ea6ee"/></svg>
-          <span class="brand-name">IRONHAMLET</span>
-        </a>
-        <p style="margin-top:14px">Instructor-led industrial cybersecurity exercises on a live, PLC-controlled process.</p>
+      <div class="footer-cta">
+        <p><strong>Prepare for the industrial incident you have not had yet.</strong>Request a demonstration, discuss a pilot, or join the early-access list and we will tell you when access opens.</p>
+        <div class="cta-row"><a class="btn btn-primary btn-sm" href="/contact/?interest=demo#lead-form">Request a demo</a><a class="btn btn-ghost btn-sm" href="/contact/?interest=early-access#lead-form">Join the early-access list</a></div>
       </div>
-      <div>
-        <h4>Product</h4>
-        <ul>
-          <li><a href="./platform/">Platform</a></li>
-          <li><a href="#how-it-works">How It Works</a></li>
-          <li><a href="#packages">Packages</a></li>
-          <li><a href="./pilot/">Pilot Program</a></li>
-        </ul>
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="/" aria-label="IronHamlet home"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ihg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffbd4a"/><stop offset="1" stop-color="#ff7a3d"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="#151c27"/><path d="M15 15h10v14h14V15h10v34H39V36H25v13H15z" fill="url(#ihg)"/><path d="M25 29h14v7H25z" fill="#1a1206" opacity=".55"/></svg><span class="brand-name">IRONHAMLET</span></a>
+          <p class="about">Industrial cyber simulation, experimentation and readiness, on fully simulated plants. No real plant is ever connected.</p>
+        </div>
+        <div>
+          <h2>Platform</h2>
+          <ul>
+            <li><a href="/platform/">Capabilities</a></li>
+            <li><a href="/environments/">Environments</a></li>
+            <li><a href="/technology/">Technology</a></li>
+            <li><a href="/knowledge/">Knowledge centre</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Solutions</h2>
+          <ul>
+            <li><a href="/solutions/industrial-organisations/">Industrial organisations</a></li>
+            <li><a href="/solutions/cybersecurity-consultancies/">Consultancies</a></li>
+            <li><a href="/solutions/research-institutions/">Research institutions</a></li>
+            <li><a href="/solutions/training-providers/">Training providers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Company</h2>
+          <ul>
+            <li><a href="/partners/">Partner programme</a></li>
+            <li><a href="/enterprise/">Licensing</a></li>
+            <li><a href="/individual/">Individual access</a></li>
+            <li><a href="/contact/">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Support and legal</h2>
+          <ul>
+            <li><a href="/support/">LIFELINE support</a></li>
+            <li><a href="/login/">Sign in</a></li>
+            <li><a href="/privacy/">Privacy</a></li>
+            <li><a href="/terms/">Terms</a></li>
+          </ul>
+        </div>
       </div>
-      <div>
-        <h4>Contact</h4>
-        <ul>
-          <li><a href="./contact/">Request a Quote</a></li>
-          <li><a href="./privacy/">Privacy</a></li>
-        </ul>
+      <div class="legal">
+        <span>&copy; <span id="year">2026</span> IronHamlet. All facilities, companies and people in IronHamlet exercises are fictional.</span>
+        <span>Simulated environments only. Not connected to any real plant.</span>
       </div>
-      <p class="legal">&copy; <span id="year">2026</span> IronHamlet. OpenPLC, FUXA, OpenSearch, and MITRE ATT&amp;CK are the property of their respective owners and are referenced descriptively.</p>
     </div>
   </footer>
-  <script src="./assets/js/site.js" defer></script>
 </body>
 </html>

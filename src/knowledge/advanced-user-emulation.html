@@ -1,0 +1,65 @@
+<!--meta
+title: User emulation in cyber ranges for OT defence
+description: Why a simulated workforce with shifts, roles and an ordinary operational trail matters for training defenders to detect attacks in industrial environments.
+primary: user emulation
+secondary: simulated workforce, benign activity, detection training, OT baseline, shift handover, cyber range realism
+published: 2026-11-27
+read_minutes: 6
+-->
+<p>User emulation is the practice of simulating the people who work in an environment, so that a training range contains the ordinary activity of a real organisation and not just an attacker. In industrial settings, those people are operators, engineers, technicians, managers and safety staff, and their activity is the background against which every attack has to be detected. This article explains why benign activity matters, what a credible simulated workforce looks like, and how to use it in detection training.</p>
+
+<h2>Attackers hide in normal work</h2>
+<p>Real industrial intrusions rarely announce themselves with tools that nobody on site would use. Adversaries have used legitimate remote access, engineering software and valid accounts, because those blend in. In the December 2015 attacks on Ukrainian electricity distribution companies, public analyses describe attackers using the operators' own control systems to open breakers remotely. The action looked, at the protocol level, like an operator's action, because in a sense it was one.</p>
+<p>That is the core problem for defenders. A protocol write from an engineering workstation is normal on most days. A remote session in the evening may be an on-call engineer. A configuration change may be planned maintenance. Detection depends on knowing what normal looks like for these people, at this site, at this time.</p>
+
+<h2>Why ranges without people mislead</h2>
+<p>A range with no simulated users has an empty background. Every login, every write and every new connection is suspicious, because nothing else is happening. Participants learn three things that do not transfer to a real site:</p>
+<ul>
+<li>that any activity is likely to be the adversary;</li>
+<li>that the right response to an anomaly is immediate escalation, without context;</li>
+<li>that investigation means finding the only event, rather than separating one event from many.</li>
+</ul>
+<p>On a real site, that behaviour produces alert fatigue, unnecessary disruption to operations and, eventually, a loss of trust between the security team and the plant. A useful range must make defenders work for their detections, as the scripted-range problem in <a href="/knowledge/operational-entropy/">operational entropy</a> also shows.</p>
+
+<h2>What a credible simulated workforce includes</h2>
+<h3>Identity and role</h3>
+<p>Each person has a name, a role and a place in the organisation: plant operator, field operator, control room engineer, maintenance technician, security analyst, plant manager, safety officer. Roles determine what they are expected to do and which systems they use.</p>
+<h3>Location and routine</h3>
+<p>People are somewhere. Field operators walk rounds past equipment. Engineers sit at workstations. Managers spend time in the control room and in meetings. A believable routine means activity is concentrated in the places and at the times you would expect.</p>
+<h3>Shifts and handovers</h3>
+<p>Plants run around the clock. Shifts change on a schedule, and each handover is a moment of risk and of record: the outgoing shift passes on what is running, what is out of service and what to watch. Handovers create predictable bursts of activity, and they are a natural point for an adversary to act while attention is divided.</p>
+<h3>An ordinary operational trail</h3>
+<p>Normal work leaves evidence: log entries, shift records, set point adjustments within normal ranges, maintenance notes, routine communications. That trail is what defenders compare suspicious activity against. It is also what an investigator uses to rule people in or out, as in the example in <a href="/knowledge/cyber-physical-causality/">cyber-physical causality</a>.</p>
+<h3>Noise</h3>
+<p>Some of the trail is irrelevant: messages about production targets, routine alarms that clear on their own, an operator acknowledging a nuisance alarm. Noise is not a flaw in the simulation. It is what forces defenders to prioritise.</p>
+
+<h2>How benign activity improves detection training</h2>
+<p>With a simulated workforce present, an exercise trains skills that empty ranges cannot.</p>
+<ul>
+<li><strong>Baselining.</strong> Participants learn what each role normally does, when and from where, and notice departures from it.</li>
+<li><strong>Correlation with people.</strong> A suspicious write becomes more or less suspicious depending on who was on shift and where they were.</li>
+<li><strong>Proportionate response.</strong> Defenders practise asking the plant before acting, rather than isolating systems on the first anomaly.</li>
+<li><strong>Collaboration.</strong> Security analysts learn to use operations records, and operators learn that their routine records are security evidence.</li>
+</ul>
+
+<h2>Designing exercises around the workforce</h2>
+<p>Whether you build your own exercises or license a range, a few practices make the simulated workforce useful rather than decorative:</p>
+<ol>
+<li><strong>Start with a familiarisation run.</strong> Let participants see a normal shift before they face an adversary, so they have a baseline.</li>
+<li><strong>Brief the roster, not the threat.</strong> Tell participants who is on site and what they do. Do not tell them what to look for.</li>
+<li><strong>Use handovers deliberately.</strong> Ask participants to read and act on shift records, and include handovers within the exercise window.</li>
+<li><strong>Review false positives.</strong> In the debrief, discuss events that were investigated and correctly ruled benign. That is good detection work, not wasted time.</li>
+</ol>
+
+<h2>How IronHamlet approaches user emulation</h2>
+<p>Advanced user emulation is one of IronHamlet's five capabilities and is available in the current release. Every site has a workforce with names, roles, locations and routines: operators on rounds, engineers at their workstations, managers and safety officers. Shifts change on schedule, and each handover is recorded as it would be on site. The result is a believable baseline of activity, so anomalies have to be found, not simply noticed.</p>
+
+<figure>
+<img src="/assets/img/product/personnel.png" width="1336" height="470" loading="lazy" alt="The personnel view of a running refinery exercise: seven simulated staff with their roles, on-shift status, location and current activity.">
+<figcaption><strong>In development.</strong> Personnel in the next-generation workspace.</figcaption>
+</figure>
+
+<p>In the current exercise client, simulated personnel and their shift status appear beside the plant, and handovers are recorded on the event timeline. The next-generation workspace, which adds dedicated personnel and communications panels, is in development. See the <a href="/platform/">platform page</a> for what is available now, and the <a href="/technology/">technology page</a> for how user emulation fits with the other capabilities.</p>
+<p>All facilities, companies and people in IronHamlet are fictional and representative. None is a replica of a real site.</p>
+
+<p>If your team needs to practise finding an adversary among ordinary work, <a href="/enterprise/">read about enterprise licensing</a> or <a href="/contact/">contact us</a> to arrange a demonstration.</p>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" role="img" aria-labelledby="t">
+<title id="t">Illustrative network topology map with enterprise, demilitarised, supervisory and control zones</title>
+<style>
+text{font-family:ui-sans-serif,system-ui,"Segoe UI",Roboto,Arial,sans-serif}
+.m{font-family:ui-monospace,"Cascadia Mono",Consolas,monospace}
+.pk{stroke-dasharray:4 10;animation:p 2s linear infinite}
+@keyframes p{to{stroke-dashoffset:-28}}
+@media (prefers-reduced-motion:reduce){.pk{animation:none}}
+</style>
+<rect width="800" height="520" rx="18" fill="#0f141b"/>
+<rect x=".5" y=".5" width="799" height="519" rx="17.5" fill="none" stroke="#2a3542"/>
+<text x="28" y="40" font-size="11" class="m" fill="#f2a93b" letter-spacing="1.5">NETWORK TOPOLOGY</text>
+<text x="772" y="40" font-size="11" text-anchor="end" class="m" fill="#8e9aab">ILLUSTRATIVE</text>
+<!-- zones -->
+<g font-size="10.5" class="m" fill="#8e9aab">
+<rect x="28" y="60" width="744" height="92" rx="10" fill="#121820" stroke="#232d39"/><text x="42" y="80">ENTERPRISE</text>
+<rect x="28" y="164" width="744" height="80" rx="10" fill="#121820" stroke="#232d39"/><text x="42" y="184">DMZ</text>
+<rect x="28" y="256" width="744" height="108" rx="10" fill="#121820" stroke="#232d39"/><text x="42" y="276">SUPERVISORY</text>
+<rect x="28" y="376" width="744" height="124" rx="10" fill="#121820" stroke="#f2a93b" stroke-opacity=".35"/><text x="42" y="396" fill="#f2a93b">CONTROL</text>
+</g>
+<!-- links -->
+<g stroke="#3a4859" stroke-width="1.6" fill="none">
+<path d="M200 112h400"/><path d="M400 112v92"/><path d="M400 204v104"/><path d="M220 308h360"/>
+<path d="M220 308v120"/><path d="M400 308v120"/><path d="M580 308v120"/><path d="M400 428h-90M400 428h90"/>
+</g>
+<g stroke="#6cc9dd" stroke-width="2" fill="none" class="pk"><path d="M400 112v92"/><path d="M400 204v104"/><path d="M400 308v120"/></g>
+<path d="M660 428 C640 380 600 340 580 308" stroke="#ff8f80" stroke-width="2" fill="none" stroke-dasharray="5 5"/>
+<!-- nodes -->
+<g font-size="11" text-anchor="middle">
+<g><rect x="160" y="96" width="80" height="32" rx="7" fill="#18212c" stroke="#33404f"/><text x="200" y="116" fill="#b5c0cd">Office</text></g>
+<g><rect x="560" y="96" width="80" height="32" rx="7" fill="#18212c" stroke="#33404f"/><text x="600" y="116" fill="#b5c0cd">Email</text></g>
+<g><rect x="350" y="96" width="100" height="32" rx="7" fill="#18212c" stroke="#33404f"/><text x="400" y="116" fill="#b5c0cd">Core switch</text></g>
+<g><rect x="340" y="188" width="120" height="32" rx="7" fill="#18212c" stroke="#33404f"/><text x="400" y="208" fill="#b5c0cd">Historian mirror</text></g>
+<g><rect x="170" y="292" width="100" height="32" rx="7" fill="#18212c" stroke="#33404f"/><text x="220" y="312" fill="#b5c0cd">Operator HMI</text></g>
+<g><rect x="350" y="292" width="100" height="32" rx="7" fill="#18212c" stroke="#33404f"/><text x="400" y="312" fill="#b5c0cd">Engineering</text></g>
+<g><rect x="530" y="292" width="100" height="32" rx="7" fill="#18212c" stroke="#33404f"/><text x="580" y="312" fill="#b5c0cd">Historian</text></g>
+<g><rect x="170" y="412" width="100" height="32" rx="7" fill="#18212c" stroke="#33404f"/><text x="220" y="432" fill="#b5c0cd">Controller A</text></g>
+<g><rect x="350" y="412" width="100" height="32" rx="7" fill="#18212c" stroke="#33404f"/><text x="400" y="432" fill="#b5c0cd">Controller B</text></g>
+<g><rect x="530" y="412" width="100" height="32" rx="7" fill="#18212c" stroke="#33404f"/><text x="580" y="432" fill="#b5c0cd">Safety system</text></g>
+<g><rect x="630" y="412" width="110" height="32" rx="7" fill="#ff8f80" fill-opacity=".1" stroke="#ff8f80"/><text x="685" y="432" fill="#ff8f80">Unknown host</text></g>
+</g>
+<text x="400" y="480" font-size="10.5" text-anchor="middle" class="m" fill="#8e9aab">observed traffic · new conversation flagged</text>
+</svg>

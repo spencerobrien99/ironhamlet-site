@@ -1,0 +1,87 @@
+<!--meta
+title: Industrial cyber range architecture explained
+description: What an industrial cyber range is made of: process simulation, control and safety logic, OT networks, telemetry, people, isolation and assessment.
+primary: industrial cyber range
+secondary: OT cyber range, ICS cyber range architecture, process simulation, cyber range design, browser-based cyber range
+published: 2026-11-27
+read_minutes: 7
+-->
+<p>An industrial cyber range is a controlled environment where people practise defending operational technology: the controllers, safety systems, networks and operators that keep a physical process running. A general IT range can get by with a set of virtual machines and an attacker. An industrial range cannot, because the thing being defended is a process with physics, and the people defending it include engineers and operators as well as security analysts. This article sets out the layers an industrial range needs, the trade-offs behind each design choice, and how IronHamlet approaches them at the level we share publicly.</p>
+
+<h2>The layers of an industrial cyber range</h2>
+
+<p>Every credible range, whatever it is built from, has to answer the same questions. What is the process doing? What is controlling it? What crosses the network? What can defenders see? Who else is on site? How is an exercise started, run and stopped? How is it kept separate from everything else? And how do you know, afterwards, what actually happened?</p>
+
+<h3>1. Process simulation</h3>
+<p>The process is the reason the plant exists: crude being heated and separated, water being dosed and filtered, a reactor held at temperature. A range needs a process model that responds to control actions with believable dynamics. Levels rise and fall with flow, temperatures lag behind heat input, and pressure builds when an outlet closes. Without this, an attack on a controller has no consequence, and a defender has nothing to protect except data.</p>
+<p>The model does not need to be an engineering design tool. It needs to be faithful enough that an operator recognises normal behaviour, that a cyber action has an effect proportional to what it would have on site, and that the effect develops over time rather than instantly.</p>
+
+<h3>2. The control layer: basic control and safety</h3>
+<p>Above the process sit the controllers. In a real plant these are programmable logic controllers (PLCs), distributed control systems and the operator workstations that supervise them. They run control loops, hold set points and raise alarms. Separately, a safety instrumented system (SIS) watches for dangerous conditions and takes the process to a safe state, independently of the basic control system.</p>
+<p>The separation matters for training. An adversary who manipulates the basic control system may be stopped by the safety system, and an adversary who also reaches the safety system creates a far more serious situation. The TRITON (also called TRISIS) malware, discovered in 2017 at a petrochemical facility, targeted a safety instrumented system directly, which is why safety behaviour belongs in any serious range rather than being treated as an optional extra.</p>
+
+<h3>3. The industrial network and its protocols</h3>
+<p>Controllers, workstations and servers talk over industrial protocols such as Modbus, DNP3, IEC 60870-5-104 or vendor-specific protocols, often with little or no authentication. A range needs a network where this traffic actually flows, so that defenders learn what normal polling looks like and what a malicious write looks like among it. A diagram of the network is not a substitute for traffic on it.</p>
+
+<h3>4. Sensors and telemetry</h3>
+<p>Defenders see the plant through instruments, alarms and historian trends, and they see the network through packet capture, flow records and intrusion detection alerts. The range should present both views, because the most useful skill in industrial defence is correlating them: noticing that a process deviation and a network event share a time and a source.</p>
+
+<h3>5. People</h3>
+<p>A plant has a workforce: operators on rounds, engineers changing configurations, managers asking for production figures, a safety officer with authority to stop the line. Their ordinary activity is where an adversary hides. A range without people trains defenders to treat every event as suspicious, which is not how a real investigation works. We cover this in depth in <a href="/knowledge/advanced-user-emulation/">advanced user emulation</a>.</p>
+
+<h3>6. Orchestration</h3>
+<p>Orchestration is everything that turns components into an exercise: choosing a facility and a scenario, assigning seats, starting the clock, deciding whether and when an adversary acts, and ending the run cleanly, including when time runs out. Good orchestration is invisible to participants. Poor orchestration shows up as exercises that start inconsistently, scenarios that cannot be repeated fairly, and results that cannot be compared.</p>
+
+<h3>7. Isolation</h3>
+<p>Isolation has two meanings. The first is that the range must never be connected to a real plant or control system. The second is that each organisation, team or client must be separate from the others, so that one group's data, network and results are not visible to another. For consultancies delivering to several clients, the second meaning is a contractual requirement, discussed in <a href="/knowledge/cyber-range-licensing-for-consultancies/">cyber range licensing for consultancies</a>.</p>
+
+<h3>8. Assessment</h3>
+<p>The final layer is evidence. An exercise is only useful if you can say afterwards what happened, what the participants saw, what they decided and what effect it had. That requires a record made at the time, with provenance, rather than a score reconstructed from memory. See <a href="/knowledge/cyber-physical-causality/">cyber-physical causality</a> for why this is harder in industrial settings than in IT.</p>
+
+<h2>Design trade-offs</h2>
+
+<h3>Real hardware, emulation or simulation</h3>
+<table>
+<thead>
+<tr><th>Approach</th><th>Strengths</th><th>Limitations</th></tr>
+</thead>
+<tbody>
+<tr><td>Real hardware</td><td>Exact device behaviour, firmware quirks and vendor tooling. Valuable for device-level research and product testing.</td><td>Expensive, slow to reset, hard to scale to many concurrent teams, and usually tied to one physical location. A physical process attached to it is often a small demonstrator rather than a plant.</td></tr>
+<tr><td>Emulation</td><td>Runs real or near-real controller software in virtual form, so logic and protocol behaviour are close to the device.</td><td>Depends on what vendors permit and what can be virtualised. The process behind the controller still has to come from somewhere.</td></tr>
+<tr><td>Simulation</td><td>Models process, control and network behaviour together, so an entire site can run, reset and vary consistently, at scale.</td><td>Fidelity depends on the quality of the models. It is a training model, not a replica of a specific device or site.</td></tr>
+</tbody>
+</table>
+<p>None of these is universally right. Device researchers need hardware. Teams learning to detect, investigate and respond across a whole site usually benefit more from breadth, repeatability and a believable process than from bit-exact firmware.</p>
+
+<h3>Browser delivery or on-premise labs</h3>
+<p>On-premise labs give an organisation physical control and can include hardware, but they need space, maintenance and someone to rebuild them between exercises. Participants have to travel to them. Browser delivery removes installation and travel, makes it practical to run the same exercise for distributed teams, and lets the provider maintain the environment centrally. The trade-off is reliance on the provider's isolation and on a reasonable internet connection, so it is worth asking any vendor how environments are separated and what is recorded.</p>
+
+<h2>How IronHamlet approaches it</h2>
+<p>IronHamlet is a proprietary simulation platform delivered in a current desktop browser. We describe what it does rather than how it is built. At that level:</p>
+<ul>
+<li><strong>Process and control.</strong> The plant runs continuously in real time. Controllers, alarms and safety instrumented systems behave as they would on site, and safety systems act independently of the basic control system.</li>
+<li><strong>Network and telemetry.</strong> Industrial protocol traffic is captured on the exercise network and made searchable, with intrusion detection alerts where the sensors raise them.</li>
+<li><strong>People.</strong> Every site has a simulated workforce with names, roles, locations and routines, who change shift and leave an ordinary operational trail.</li>
+<li><strong>Composition.</strong> Facilities are composed from a library of validated industrial building blocks, which is how the catalogue reached <a href="/environments/">ten production facilities across ten sectors</a>.</li>
+<li><strong>Isolation.</strong> Each organisation gets a private, isolated environment: its own plant, network and people. No exercise is ever connected to a real plant, and every screen says so.</li>
+<li><strong>Assessment.</strong> Completed exercises are assessed and saved, with an after-action review for the participant.</li>
+</ul>
+
+<figure>
+<img src="/assets/img/product/exercise-client.png" width="1600" height="830" loading="lazy" alt="An IronHamlet exercise at an automotive assembly line: a 3D view of the plant, live control-system values and controller state, the event timeline showing a shift handover, and the list of simulated personnel on shift.">
+<figcaption><strong>Available.</strong> The current exercise client: plant view, live values, timeline and personnel.</figcaption>
+</figure>
+
+<p>A faster, fully web-native workspace with a dedicated security operations view is in development. Our <a href="/platform/">platform page</a> marks each capability as available, in development or planned, and the <a href="/technology/">technology page</a> explains the five capabilities behind it.</p>
+
+<h2>Questions to ask of any range</h2>
+<ul>
+<li>Does the process respond to control actions over time, or do attacks simply change a value?</li>
+<li>Is there a safety system, and does it behave independently of the basic control system?</li>
+<li>Is there real protocol traffic to investigate, or only pre-written alerts?</li>
+<li>Are there people on site whose normal activity defenders must distinguish from an attack?</li>
+<li>How are organisations and clients isolated from one another?</li>
+<li>What evidence is kept when an exercise ends, and can it be verified?</li>
+</ul>
+
+<p>If you are evaluating an industrial range for a team or for clients, <a href="/enterprise/">read about enterprise and consultancy licensing</a> or <a href="/contact/">arrange a demonstration</a> on a recorded run of a real exercise.</p>

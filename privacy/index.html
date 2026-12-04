@@ -3,98 +3,131 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Notice | IronHamlet</title>
-  <meta name="description" content="How IronHamlet handles information submitted through ironhamlet.com.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io mailto:; base-uri 'self'; object-src 'none'; media-src 'self'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Privacy notice | IronHamlet</title>
+  <meta name="description" content="How the IronHamlet website handles the information you send us: no cookies, no tracking and no third-party requests beyond the contact form.">
   <link rel="canonical" href="https://ironhamlet.com/privacy/">
-  <meta name="theme-color" content="#0c141d">
+  <meta name="theme-color" content="#07090d">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="IronHamlet">
-  <meta property="og:title" content="Privacy Notice | IronHamlet">
-  <meta property="og:description" content="How IronHamlet handles information submitted through ironhamlet.com.">
+  <meta property="og:title" content="Privacy notice | IronHamlet">
+  <meta property="og:description" content="How the IronHamlet website handles the information you send us: no cookies, no tracking and no third-party requests beyond the contact form.">
   <meta property="og:url" content="https://ironhamlet.com/privacy/">
   <meta property="og:image" content="https://ironhamlet.com/assets/img/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="IronHamlet: industrial cybersecurity exercises on a live plant">
+  <meta property="og:image:alt" content="IronHamlet: industrial cybersecurity simulation">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Privacy Notice | IronHamlet">
-  <meta name="twitter:description" content="How IronHamlet handles information submitted through ironhamlet.com.">
-  <meta name="twitter:image" content="https://ironhamlet.com/assets/img/og-image.png">
-  <link rel="icon" href="../assets/img/mark.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/css/site.css">
+  <link rel="icon" href="/assets/img/mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script src="/assets/js/site.js" defer></script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ironhamlet.com/"}, {"@type": "ListItem", "position": 2, "name": "Privacy notice", "item": "https://ironhamlet.com/privacy/"}]}]}
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-
   <header class="site-header">
     <div class="container">
-      <a class="brand" href="../" aria-label="IronHamlet home">
-        <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="10" fill="#16222e"/><path d="M14 14h11v14h14V14h11v36H39V36H25v14H14z" fill="#2b7bcc"/><path d="M25 28h14v8H25z" fill="#5ea6ee"/></svg>
-        <span class="brand-name">IRONHAMLET</span>
-      </a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <a class="brand" href="/" aria-label="IronHamlet home"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ihg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffbd4a"/><stop offset="1" stop-color="#ff7a3d"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="#151c27"/><path d="M15 15h10v14h14V15h10v34H39V36H25v13H15z" fill="url(#ihg)"/><path d="M25 29h14v7H25z" fill="#1a1206" opacity=".55"/></svg><span class="brand-name">IRONHAMLET</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span>Menu</button>
       <nav id="site-nav" class="nav" aria-label="Primary">
-        <a href="../platform/">Platform</a>
-        <a href="../#how-it-works">How It Works</a>
-        <a href="../pilot/">Pilot Program</a>
-        <a class="btn btn-primary" href="../contact/">Request a Quote</a>
+        <a href="/platform/">Platform</a>
+        <div class="nav-group">
+          <button class="nav-sub-toggle" type="button" aria-expanded="false" aria-controls="nav-solutions">Solutions <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul id="nav-solutions" class="nav-sub"><li><a href="/solutions/industrial-organisations/">Industrial organisations<small>SOC, control room and plant teams</small></a></li><li><a href="/solutions/cybersecurity-consultancies/">Cybersecurity consultancies<small>Client exercises and assessments</small></a></li><li><a href="/solutions/research-institutions/">Research institutions<small>Controlled, auditable experiments</small></a></li><li><a href="/solutions/training-providers/">Training providers<small>Instructor-supervised courses</small></a></li><li class="nav-sub-all"><a href="/solutions/">All solutions</a></li></ul>
+        </div>
+        <a href="/environments/">Environments</a>
+        <a href="/partners/">Partners</a>
+        <a href="/knowledge/">Resources</a>
+        <a class="nav-signin" href="/login/">Sign in</a>
+        <a class="btn btn-primary btn-sm" href="/contact/?interest=demo#lead-form">Request a demo</a>
       </nav>
     </div>
   </header>
-
   <main id="main">
     <section class="page-hero">
-      <div class="container">
+      <div class="container narrow">
         <p class="eyebrow">Privacy</p>
         <h1>Privacy notice</h1>
+        <p class="lead">How this website handles the information you send us.</p>
       </div>
     </section>
-    <section>
-      <div class="container" style="max-width:780px">
+
+    <section class="tight">
+      <div class="container prose">
         <h2>What we collect</h2>
-        <p>This website does not use cookies, analytics, or advertising trackers. When you send a demo request, we receive the details you enter: your name, work email, organization, and any optional information you provide.</p>
+        <p>This website does not use cookies, analytics or advertising trackers, and it loads no third-party fonts or scripts. When you send an inquiry, we receive the details you enter: your name and business email, plus any optional information you choose to provide (company or organisation, what you are interested in, team size, preferred contact method and your message). We do not ask for phone numbers, addresses or payment details on this site.</p>
         <h2>How we use it</h2>
-        <p>We use those details only to respond to your request and to discuss a demonstration or pilot with you. We do not sell or share them with third parties for marketing.</p>
+        <p>We use those details only to respond to your inquiry and to discuss IronHamlet with you. You confirm this when you submit the form. We do not sell your details or share them with third parties for marketing.</p>
         <h2>Service providers</h2>
-        <p>The site is hosted on GitHub Pages and loads fonts from Google Fonts. Submitting the demo request form opens your own email application with your request filled in, and it reaches us as an ordinary email. These providers process data under their own privacy policies.</p>
+        <p>The site is hosted on GitHub Pages. Inquiries submitted through the form are processed by Formspree, which stores a copy of each submission in our Formspree account and forwards it to our business email, hosted by Microsoft 365. If you email us directly, your message reaches us as an ordinary email. These providers process data under their own privacy policies.</p>
+        <h2>How long we keep it</h2>
+        <p>If an inquiry has had no activity for 12 months and has not led to an engagement, we delete it from our email and from our Formspree account. We do this in a regular manual review, so an inquiry may remain for a short time after the 12 months have passed. Where Formspree's tools do not let us delete a copy directly, we ask Formspree to remove it. Records connected to an engagement are kept for as long as that work and our legal obligations require.</p>
+        <h2>The IronHamlet product</h2>
+        <p>This notice covers the website. A privacy notice for the IronHamlet product, covering accounts, purchases and exercise records, will be published here before purchasing opens.</p>
         <h2>Your choices</h2>
-        <p>You can ask us to delete the information you submitted at any time by replying to any message from us.</p>
-        <p class="muted">Last updated October 2026.</p>
+        <p>You can ask us to correct or delete the information you submitted at any time by writing to <a href="mailto:spencer@ironhamlet.com">spencer@ironhamlet.com</a> or replying to any message from us.</p>
+        <p class="fineprint">Last updated November 2026.</p>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container">
-      <div>
-        <a class="brand" href="../" aria-label="IronHamlet home">
-          <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="10" fill="#16222e"/><path d="M14 14h11v14h14V14h11v36H39V36H25v14H14z" fill="#2b7bcc"/><path d="M25 28h14v8H25z" fill="#5ea6ee"/></svg>
-          <span class="brand-name">IRONHAMLET</span>
-        </a>
-        <p style="margin-top:14px">Instructor-led industrial cybersecurity exercises on a live, PLC-controlled process.</p>
+      <div class="footer-cta">
+        <p><strong>Prepare for the industrial incident you have not had yet.</strong>Request a demonstration, discuss a pilot, or join the early-access list and we will tell you when access opens.</p>
+        <div class="cta-row"><a class="btn btn-primary btn-sm" href="/contact/?interest=demo#lead-form">Request a demo</a><a class="btn btn-ghost btn-sm" href="/contact/?interest=early-access#lead-form">Join the early-access list</a></div>
       </div>
-      <div>
-        <h4>Product</h4>
-        <ul>
-          <li><a href="../platform/">Platform</a></li>
-          <li><a href="../#how-it-works">How It Works</a></li>
-          <li><a href="../pilot/">Pilot Program</a></li>
-        </ul>
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="/" aria-label="IronHamlet home"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ihg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffbd4a"/><stop offset="1" stop-color="#ff7a3d"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="#151c27"/><path d="M15 15h10v14h14V15h10v34H39V36H25v13H15z" fill="url(#ihg)"/><path d="M25 29h14v7H25z" fill="#1a1206" opacity=".55"/></svg><span class="brand-name">IRONHAMLET</span></a>
+          <p class="about">Industrial cyber simulation, experimentation and readiness, on fully simulated plants. No real plant is ever connected.</p>
+        </div>
+        <div>
+          <h2>Platform</h2>
+          <ul>
+            <li><a href="/platform/">Capabilities</a></li>
+            <li><a href="/environments/">Environments</a></li>
+            <li><a href="/technology/">Technology</a></li>
+            <li><a href="/knowledge/">Knowledge centre</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Solutions</h2>
+          <ul>
+            <li><a href="/solutions/industrial-organisations/">Industrial organisations</a></li>
+            <li><a href="/solutions/cybersecurity-consultancies/">Consultancies</a></li>
+            <li><a href="/solutions/research-institutions/">Research institutions</a></li>
+            <li><a href="/solutions/training-providers/">Training providers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Company</h2>
+          <ul>
+            <li><a href="/partners/">Partner programme</a></li>
+            <li><a href="/enterprise/">Licensing</a></li>
+            <li><a href="/individual/">Individual access</a></li>
+            <li><a href="/contact/">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Support and legal</h2>
+          <ul>
+            <li><a href="/support/">LIFELINE support</a></li>
+            <li><a href="/login/">Sign in</a></li>
+            <li><a href="/privacy/">Privacy</a></li>
+            <li><a href="/terms/">Terms</a></li>
+          </ul>
+        </div>
       </div>
-      <div>
-        <h4>Contact</h4>
-        <ul>
-          <li><a href="../contact/">Request a Quote</a></li>
-          <li><a href="../privacy/">Privacy</a></li>
-        </ul>
+      <div class="legal">
+        <span>&copy; <span id="year">2026</span> IronHamlet. All facilities, companies and people in IronHamlet exercises are fictional.</span>
+        <span>Simulated environments only. Not connected to any real plant.</span>
       </div>
-      <p class="legal">&copy; <span id="year">2026</span> IronHamlet. OpenPLC, FUXA, OpenSearch, and MITRE ATT&amp;CK are the property of their respective owners and are referenced descriptively.</p>
     </div>
   </footer>
-  <script src="../assets/js/site.js" defer></script>
 </body>
 </html>

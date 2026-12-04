@@ -1,8 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ironhamlet.com/</loc><lastmod>2026-10-11</lastmod></url>
-  <url><loc>https://ironhamlet.com/platform/</loc><lastmod>2026-10-11</lastmod></url>
-  <url><loc>https://ironhamlet.com/pilot/</loc><lastmod>2026-10-11</lastmod></url>
-  <url><loc>https://ironhamlet.com/contact/</loc><lastmod>2026-10-11</lastmod></url>
-  <url><loc>https://ironhamlet.com/privacy/</loc><lastmod>2026-10-11</lastmod></url>
+  <url><loc>https://ironhamlet.com/</loc></url>
+  <url><loc>https://ironhamlet.com/platform/</loc></url>
+  <url><loc>https://ironhamlet.com/solutions/</loc></url>
+  <url><loc>https://ironhamlet.com/solutions/industrial-organisations/</loc></url>
+  <url><loc>https://ironhamlet.com/solutions/cybersecurity-consultancies/</loc></url>
+  <url><loc>https://ironhamlet.com/solutions/research-institutions/</loc></url>
+  <url><loc>https://ironhamlet.com/solutions/training-providers/</loc></url>
+  <url><loc>https://ironhamlet.com/partners/</loc></url>
+  <url><loc>https://ironhamlet.com/environments/</loc></url>
+  <url><loc>https://ironhamlet.com/technology/</loc></url>
+  <url><loc>https://ironhamlet.com/individual/</loc></url>
+  <url><loc>https://ironhamlet.com/enterprise/</loc></url>
+  <url><loc>https://ironhamlet.com/pricing/</loc></url>
+  <url><loc>https://ironhamlet.com/login/</loc></url>
+  <url><loc>https://ironhamlet.com/support/</loc></url>
+  <url><loc>https://ironhamlet.com/contact/</loc></url>
+  <url><loc>https://ironhamlet.com/privacy/</loc></url>
+  <url><loc>https://ironhamlet.com/terms/</loc></url>
+  <url><loc>https://ironhamlet.com/knowledge/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://ironhamlet.com/knowledge/industrial-cyber-range-architecture/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://ironhamlet.com/knowledge/cyber-physical-causality/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://ironhamlet.com/knowledge/operational-entropy/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://ironhamlet.com/knowledge/advanced-user-emulation/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://ironhamlet.com/knowledge/ot-incident-response-training/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://ironhamlet.com/knowledge/industrial-cybersecurity-workforce-development/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://ironhamlet.com/knowledge/cyber-range-licensing-for-consultancies/</loc><lastmod>2026-11-27</lastmod></url>
 </urlset>
