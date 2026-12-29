@@ -189,7 +189,7 @@ def check(root: Path = ROOT):
         noindex = "noindex" in pg.meta.get("robots", "")
         if not noindex and rel != "404.html":
             indexable.add(url_for(rel))
-        if pg.lang != "en":
+        if pg.lang != "en-US":
             errors.append(f"{where}: <html lang> is {pg.lang!r}")
         if not pg.title:
             errors.append(f"{where}: missing <title>")

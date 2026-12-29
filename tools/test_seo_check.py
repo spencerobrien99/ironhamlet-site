@@ -21,7 +21,7 @@ def tearDownModule():
     S.PRIVATE_LEAKS = _SAVED
 
 WF = "      run: |\n        cp -r index.html 404.html robots.txt sitemap.xml a b _site/\n"
-GOOD = """<!doctype html><html lang="en"><head><title>{t}</title>
+GOOD = """<!doctype html><html lang="en-US"><head><title>{t}</title>
 <meta name="description" content="{d}"><link rel="canonical" href="https://ironhamlet.com/{p}">
 <meta property="og:title" content="x"><meta property="og:description" content="x">
 <meta property="og:url" content="x"><meta property="og:image" content="x">{extra}</head>

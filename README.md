@@ -44,13 +44,18 @@ Internal names are never listed in this repository: put them, one regular
 expression per line, in `.git/info/internal-patterns` (local only). The hook
 and `tools/seo_check.py` both read that file.
 
+## Editorial standard
+
+Use American English (en-US) for all customer-facing copy, navigation, accessible labels, and SEO metadata.
+Keep the existing `/solutions/industrial-organisations/` URL for compatibility with published links.
+
 ## Brand system (v2)
 
 All in `assets/css/site.css`, section 1 (tokens). System font stacks only, no web fonts or CDNs, so the CSP
 stays `'self'`.
 
-- Colour: graphite surfaces (`--c-bg`, `--c-surface`, `--c-surface-2`), text (`--c-text`, `--c-text-2`,
-  `--c-muted`), one amber action colour (`--c-accent`, ink `--c-accent-ink`) and one cyan data/link colour
+- Color: graphite surfaces (`--c-bg`, `--c-surface`, `--c-surface-2`), text (`--c-text`, `--c-text-2`,
+  `--c-muted`), one amber action color (`--c-accent`, ink `--c-accent-ink`) and one cyan data/link color
   (`--c-signal`). Every text token is at least 5.8:1 against every surface (muted on surface-2 is the lowest);
   amber buttons carry 9.3:1 ink.
 - Type: `--fs-xs` to `--fs-display` (modular scale on a 17px base), mono eyebrows.

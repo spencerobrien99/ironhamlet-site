@@ -72,6 +72,17 @@ class PrivateMaterialRules(unittest.TestCase):
             self.assertTrue(any(re.search(p, txt) for p, _ in C.PRIVATE_TEXT), txt)
 
 
+class AmericanEnglishRules(unittest.TestCase):
+    def test_flags_text_and_metadata(self):
+        text = '<meta content="Programme and defence"><p>Industrial organisations practise.</p>'
+        self.assertEqual([m.group(0) for m in C.british_spellings(text)],
+                         ["Programme", "defence", "organisations", "practise"])
+
+    def test_allows_american_words_and_legacy_url(self):
+        text = '<a href="/solutions/industrial-organisations/">Industrial organizations</a>'
+        self.assertFalse(list(C.british_spellings(text + ' practice, program, defense')))
+
+
 class SiteIsClean(unittest.TestCase):
     def test_whole_site_passes(self):
         self.assertEqual(C.main(), 0)

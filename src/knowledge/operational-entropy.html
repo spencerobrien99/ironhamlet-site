@@ -1,8 +1,8 @@
 <!--meta
 title: Operational entropy in cyber range exercises
-description: Why scripted cyber ranges train pattern-matching, how controlled variation in plant behaviour helps, and how commit-and-reveal keeps runs verifiable.
+description: Why scripted cyber ranges train pattern-matching, how controlled variation in plant behavior helps, and how commit-and-reveal keeps runs verifiable.
 primary: operational entropy
-secondary: cyber range randomisation, scenario variation, commit and reveal, exercise fairness, OT detection training
+secondary: cyber range randomization, scenario variation, commit and reveal, exercise fairness, OT detection training
 published: 2026-11-27
 read_minutes: 6
 -->
@@ -12,14 +12,14 @@ read_minutes: 6
 <p>Many exercises are built as scripts. At minute five, a phishing email arrives. At minute twelve, a workstation scans the controller network. At minute twenty, a set point changes. Scripts are easy to build, easy to brief and easy to score. They also have predictable failure modes.</p>
 <ul>
 <li><strong>Participants learn the script.</strong> After one run, or one conversation with a colleague who has done it, the exercise becomes a memory test. People look for the thing they know is coming.</li>
-<li><strong>The background is too clean.</strong> If nothing happens except the attack, any event is suspicious. Defenders never practise the real skill, which is separating an anomaly from the normal noise of operations.</li>
+<li><strong>The background is too clean.</strong> If nothing happens except the attack, any event is suspicious. Defenders never practice the real skill, which is separating an anomaly from the normal noise of operations.</li>
 <li><strong>Timing becomes a cue.</strong> When the adversary always acts at the same point, participants anticipate it. Detection speed in the exercise says little about detection speed on site.</li>
 <li><strong>Repeat runs add little.</strong> A team that runs the same script twice improves its score without improving its capability.</li>
 </ul>
 <p>The underlying issue is that scripted ranges reward pattern-matching against the scenario, rather than reasoning about the plant.</p>
 
 <h2>Two kinds of variation</h2>
-<h3>Variation in plant behaviour</h3>
+<h3>Variation in plant behavior</h3>
 <p>Physical processes are noisy. Sensors have measurement noise and slow drift. Equipment degrades: a pump's performance falls, a heat exchanger fouls, a valve becomes sticky. Disturbances arrive from outside, such as changes in feed composition or ambient temperature. Control loops respond to all of it, so controller outputs move even when nobody touches them.</p>
 <p>When this variation is present, defenders have to learn what normal looks like as a band rather than a line. A temperature that wanders within its usual range is not an incident. A temperature that departs from it at the same moment as a network write might be.</p>
 
@@ -47,7 +47,7 @@ read_minutes: 6
 
 <h2>What verifiable variation enables</h2>
 <ul>
-<li><strong>Honest attribution in review.</strong> The after-action review can separate planned scenario events, random operational variation and participant actions. This is a precondition for the kind of <a href="/knowledge/cyber-physical-causality/">causal review</a> described elsewhere in this knowledge centre.</li>
+<li><strong>Honest attribution in review.</strong> The after-action review can separate planned scenario events, random operational variation and participant actions. This is a precondition for the kind of <a href="/knowledge/cyber-physical-causality/">causal review</a> described elsewhere in this knowledge center.</li>
 <li><strong>Repeat runs with value.</strong> A team can run the same facility again and face a different plant, so a second run measures capability rather than recall.</li>
 <li><strong>Defensible comparisons.</strong> Results across teams or clients can be compared knowing that each run's variation stayed within the same bounds.</li>
 <li><strong>Trust from participants.</strong> People accept a difficult result more readily when they can see the conditions were fixed in advance.</li>
@@ -58,7 +58,7 @@ read_minutes: 6
 <p>The variation for a run is committed when the exercise starts and revealed when it ends, so the review can show exactly what was planned, what was random and what you did. No two runs are the same, and every run can be verified. The adversary is possible in an exercise but never announced, so participants work the plant rather than wait for a cue.</p>
 
 <figure>
-<img src="/assets/img/product/exercise-start.png" width="1230" height="640" loading="lazy" alt="The last step before starting an exercise: a summary of the experience, facility, industry, seat, duration, difficulty and adversary (possible, never announced), an option to offer the defensive Coach, and a note that a private, isolated environment is prepared for the organisation in three to four minutes.">
+<img src="/assets/img/product/exercise-start.png" width="1230" height="640" loading="lazy" alt="The last step before starting an exercise: a summary of the experience, facility, industry, seat, duration, difficulty and adversary (possible, never announced), an option to offer the defensive Coach, and a note that a private, isolated environment is prepared for the organization in three to four minutes.">
 <figcaption><strong>Product screenshot.</strong> Starting an exercise in the hosted product. The adversary is possible, never announced.</figcaption>
 </figure>
 
