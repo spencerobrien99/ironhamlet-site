@@ -35,7 +35,7 @@ PAGES = [
      "What the IronHamlet ICS cyber range does today and what is planned: environments, FREESTYLE, WATCHTOWER, "
      "NETMAP, COACH and after-action evidence.", True),
     ("solutions", "solutions", "solutions", "OT cyber readiness solutions by audience | IronHamlet",
-     "How industrial organisations, cybersecurity consultancies, research institutions and training providers use "
+     "How industrial organizations, cybersecurity consultancies, research institutions and training providers use "
      "IronHamlet for industrial cyber readiness.", True),
     ("solutions/industrial-organisations", "solutions-industrial", "solutions",
      "OT cyber readiness for industrial operators | IronHamlet",
@@ -54,7 +54,7 @@ PAGES = [
      "Run instructor-supervised industrial cybersecurity courses on living simulated plants, with observer seats and "
      "after-action reports for every participant.", True),
     ("partners", "partners", "partners", "Partner with IronHamlet: OT security partners | IronHamlet",
-     "Register interest in the IronHamlet partner programme for consultancies, training providers and research "
+     "Register interest in the IronHamlet partner program for consultancies, training providers and research "
      "institutions. No partnerships are announced yet.", True),
     ("environments", "environments", "environments", "Simulated industrial facilities for cyber training | IronHamlet",
      "Ten simulated industrial facilities for cybersecurity training, from a refinery crude unit to water treatment, "
@@ -63,10 +63,10 @@ PAGES = [
      "Five capabilities behind IronHamlet's cyber-physical simulation for cybersecurity: user emulation, operational "
      "entropy, modular design and auditable causality.", True),
     ("individual", "individual", "individual", "Hands-on OT cybersecurity training online | IronHamlet",
-     "Practise detecting and responding to OT attacks on living simulated plants in your browser. Individual access "
+     "Practice detecting and responding to OT attacks on living simulated plants in your browser. Individual access "
      "for one person; pricing on request.", True),
     ("enterprise", "enterprise", "enterprise", "Enterprise OT cyber range licensing | IronHamlet",
-     "License the IronHamlet OT cyber range for your security team, training programme or consultancy practice. "
+     "License the IronHamlet OT cyber range for your security team, training program or consultancy practice. "
      "A private environment, scoped and quoted individually.", True),
     ("pricing", "pricing", "pricing", "ICS cyber range pricing | IronHamlet",
      "Enterprise and consultancy licensing is quoted individually. Individual access is priced on request. "
@@ -94,7 +94,7 @@ NAV = [("platform", "/platform/", "Platform"), ("solutions", "/solutions/", "Sol
        ("environments", "/environments/", "Environments"), ("partners", "/partners/", "Partners"),
        ("knowledge", "/knowledge/", "Resources")]
 
-SOLUTIONS = [("/solutions/industrial-organisations/", "Industrial organisations", "SOC, control room and plant teams"),
+SOLUTIONS = [("/solutions/industrial-organisations/", "Industrial organizations", "SOC, control room and plant teams"),
              ("/solutions/cybersecurity-consultancies/", "Cybersecurity consultancies", "Client exercises and assessments"),
              ("/solutions/research-institutions/", "Research institutions", "Controlled, auditable experiments"),
              ("/solutions/training-providers/", "Training providers", "Instructor-supervised courses")]
@@ -120,7 +120,7 @@ def head(out, title, desc, indexable=True, extra="", og_type="website"):
     t, d = html.escape(title), html.escape(desc)
     robots = "" if indexable else '\n  <meta name="robots" content="noindex">'
     return f"""<!doctype html>
-<html lang="en">
+<html lang="en-US">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -200,13 +200,13 @@ FOOTER = f"""  <footer class="site-footer">
             <li><a href="/platform/">Capabilities</a></li>
             <li><a href="/environments/">Environments</a></li>
             <li><a href="/technology/">Technology</a></li>
-            <li><a href="/knowledge/">Knowledge centre</a></li>
+            <li><a href="/knowledge/">Knowledge center</a></li>
           </ul>
         </div>
         <div>
           <h2>Solutions</h2>
           <ul>
-            <li><a href="/solutions/industrial-organisations/">Industrial organisations</a></li>
+            <li><a href="/solutions/industrial-organisations/">Industrial organizations</a></li>
             <li><a href="/solutions/cybersecurity-consultancies/">Consultancies</a></li>
             <li><a href="/solutions/research-institutions/">Research institutions</a></li>
             <li><a href="/solutions/training-providers/">Training providers</a></li>
@@ -215,7 +215,7 @@ FOOTER = f"""  <footer class="site-footer">
         <div>
           <h2>Company</h2>
           <ul>
-            <li><a href="/partners/">Partner programme</a></li>
+            <li><a href="/partners/">Partner program</a></li>
             <li><a href="/enterprise/">Licensing</a></li>
             <li><a href="/individual/">Individual access</a></li>
             <li><a href="/contact/">Contact</a></li>
@@ -254,20 +254,20 @@ SOFTWARE = {"@type": "SoftwareApplication", "@id": f"{SITE}/#software", "name": 
             "description": "Industrial cyber simulation, experimentation and readiness platform: complete simulated "
                            "industrial facilities with a running process, simulated personnel and industrial network "
                            "telemetry, for detecting, investigating and recovering from cyber attacks. Licensed to "
-                           "organisations.",
+                           "organizations.",
             # Implemented capabilities only (see /platform/ for what is planned).
             "featureList": ["Simulated industrial facilities across ten sectors",
                             "Attack scenarios with physical consequences and recovery",
                             "SOC investigation workspace with network detections",
                             "Network topology view", "Unscored on-demand practice sessions",
                             "Team roles: SOC lead, control room, plant management, instructor, observer",
-                            "After-action evidence and reports", "Multi-tenant organisations",
+                            "After-action evidence and reports", "Multi-tenant organizations",
                             "Automatic environment teardown"]}
 
 KNOWLEDGE_ORDER = ["industrial-cyber-range-architecture", "cyber-physical-causality", "operational-entropy",
                    "advanced-user-emulation", "ot-incident-response-training",
                    "industrial-cybersecurity-workforce-development", "cyber-range-licensing-for-consultancies"]
-KNOWLEDGE_TITLE = "OT cyber range guides: knowledge centre | IronHamlet"
+KNOWLEDGE_TITLE = "OT cyber range guides: knowledge center | IronHamlet"
 KNOWLEDGE_DESC = ("OT cyber range guides: industrial cyber range architecture, cyber-physical causality, OT incident "
                   "response training and workforce development.")
 META_KEYS = {"title", "description", "primary", "secondary", "published", "updated", "read_minutes"}
@@ -282,7 +282,7 @@ CARD = """          <a class="card article-card reveal" href="/knowledge/{slug}/
 INDEX = """    <section class="page-hero">
       <div class="container">
         {crumbs}
-        <p class="eyebrow">Knowledge centre</p>
+        <p class="eyebrow">Knowledge center</p>
         <h1>Industrial cybersecurity, explained.</h1>
         <p class="lead">How industrial cyber ranges work, why cause and effect matter in OT incidents, and how teams build the skills to respond. Written by the team that builds IronHamlet.</p>
       </div>
@@ -300,7 +300,7 @@ INDEX = """    <section class="page-hero">
     <section class="tight">
       <div class="container">
         <div class="cta-band reveal">
-          <div><h2>See it on a running plant.</h2><p>IronHamlet is licensed to industrial organisations, consultancies, research institutions and training providers.</p></div>
+          <div><h2>See it on a running plant.</h2><p>IronHamlet is licensed to industrial organizations, consultancies, research institutions and training providers.</p></div>
           <div class="cta-row"><a class="btn btn-primary" href="/contact/?interest=demo#lead-form">Request a demo <span class="arrow" aria-hidden="true">&rarr;</span></a><a class="btn btn-ghost" href="/solutions/">Solutions</a></div>
         </div>
       </div>
@@ -310,7 +310,7 @@ INDEX = """    <section class="page-hero">
 ARTICLE = """    <section class="page-hero">
       <div class="container narrow">
         {crumbs}
-        <p class="eyebrow">Knowledge centre</p>
+        <p class="eyebrow">Knowledge center</p>
         <h1>{title}</h1>
         <p class="lead">{desc}</p>
         <p class="article-meta">{meta}</p>
@@ -323,7 +323,7 @@ ARTICLE = """    <section class="page-hero">
 {body}
         </article>
         <aside class="related" aria-label="Related articles">
-          <h2 class="u-fs-15">More from the knowledge centre</h2>
+          <h2 class="u-fs-15">More from the knowledge center</h2>
           <ul>{related}</ul>
         </aside>
       </div>
@@ -409,7 +409,7 @@ def build() -> dict[Path, str]:
             sitemap.append((f"{SITE}/{d + '/' if d else ''}", None))
 
     arts = load_articles()
-    kc = [("Home", "/"), ("Knowledge centre", "/knowledge/")]
+    kc = [("Home", "/"), ("Knowledge center", "/knowledge/")]
     cards = "\n".join(CARD.format(slug=slug, title=html.escape(m["title"]), desc=html.escape(m["description"]),
                                   mins=int(m["read_minutes"])) for slug, m, _ in arts)
     items = {"@type": "ItemList", "itemListElement": [
@@ -431,7 +431,7 @@ def build() -> dict[Path, str]:
         meta_line += f' &middot; {int(m["read_minutes"])} min read &middot; IronHamlet'
         img = re.search(r'<img[^>]+src="(/assets/img/[^"]+)"', body)
         art = {"@type": "TechArticle", "headline": m["title"], "description": m["description"],
-               "datePublished": m["published"], "dateModified": m["updated"], "inLanguage": "en",
+               "datePublished": m["published"], "dateModified": m["updated"], "inLanguage": "en-US",
                "mainEntityOfPage": f"{SITE}{path}",
                "author": {"@type": "Organization", "name": "IronHamlet", "url": f"{SITE}/"},
                "publisher": ORG, "image": f"{SITE}{img.group(1) if img else '/assets/img/og-image.png'}",
@@ -468,8 +468,8 @@ def llms_txt(arts):
 > so that teams can detect, investigate and respond to cyber attacks and review every decision afterwards.
 
 Key facts:
-- Licensed to organisations: security teams, training providers and consultancies. Enterprise and consultancy
-  licences are scoped and quoted individually.
+- Licensed to organizations: security teams, training providers and consultancies. Enterprise and consultancy
+  licenses are scoped and quoted individually.
 - Individual access: one licensed individual, one exercise at a time; pricing on request.
 - Every facility, company and person in an exercise is fictional. No exercise is connected to a real plant.
 - Capabilities on the website are marked Implemented, In development or Planned; only Implemented items are released.
@@ -480,7 +480,7 @@ Key facts:
 
 {pages}
 
-## Knowledge centre
+## Knowledge center
 
 {guides}
 

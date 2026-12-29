@@ -7,6 +7,7 @@ Fails (exit 1) if any published file:
     or hostnames of the operational cyber range,
   - contains unassembled template markers or placeholder text,
   - contains emoji,
+  - reintroduces known British English spellings in public page copy or metadata,
   - makes a scope claim beyond validated capability (OVERCLAIMS),
   - publishes internal commercial material (CRM files, sales tooling, drafts),
   - breaks the lead form's required fields, consent, honeypot or endpoint.
@@ -87,6 +88,23 @@ LEAD_FORM_REQUIRED = [
 ]
 
 
+# Keep customer-facing text and metadata in American English. Do not rename
+# the existing industrial-organisations URL because external links depend on it.
+BRITISH_SPELLINGS = re.compile(
+    r"\b(?:behaviours?|catalogues?|centres?|colours?|defence|familiarisation|judgement|"
+    r"labelled|labelling|licences?|organisations?|pasteurisation|practis(?:e|es|ed|ing)|"
+    r"pressurised|prioritis(?:e|es|ed|ing|ation)|programmes?|randomisation|"
+    r"recognis(?:e|es|ed|ing)|synchronis(?:e|es|ed|ing|ation)|virtualis(?:e|es|ed|ing|ation))\b",
+    re.IGNORECASE,
+)
+
+
+def british_spellings(text):
+    # Mask only the established route, keeping offsets for useful line numbers.
+    url = "/solutions/industrial-organisations/"
+    return BRITISH_SPELLINGS.finditer(text.replace(url, " " * len(url)))
+
+
 def visible_text(html_text):
     t = re.sub(r"(?s)<script.*?</script>|<style.*?</style>|<!--.*?-->", " ", html_text)
     return re.sub(r"<[^>]+>", " ", t)
@@ -123,6 +141,10 @@ def main():
             for m in re.finditer(pattern, text):
                 line = text.count("\n", 0, m.start()) + 1
                 errors.append(f"{rel}:{line}: {label}: {m.group(0)[:40]!r}")
+        if f.suffix == ".html" or f.name == "llms.txt":
+            for m in british_spellings(text):
+                line = text.count("\n", 0, m.start()) + 1
+                errors.append(f"{rel}:{line}: use American English: {m.group(0)!r}")
         if PRIVATE_NAME.search(f.name):
             errors.append(f"{rel}: internal/private file must not be published")
         for pattern, label in PRIVATE_TEXT:
